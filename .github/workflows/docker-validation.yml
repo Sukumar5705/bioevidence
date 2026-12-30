@@ -1,0 +1,189 @@
+name: BioEvidence CPU Docker Validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docker-validation:
+    if: github.ref == 'refs/heads/main'
+
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+
+    steps:
+
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Prepare disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+          df -h
+
+      - name: Verify Docker environment
+        run: |
+          docker --version
+          docker compose version
+          docker info --format '{{.NCPU}} CPUs'
+
+      - name: Build CPU Docker image and run fast tests
+        run: |
+          docker compose --progress plain build api
+
+      - name: Install Kaggle CLI
+        run: |
+          python -m pip install --no-cache-dir kaggle
+
+      - name: Download private runtime
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/bioevidence-runtime"
+
+          kaggle datasets download \
+            -d galigopuram/bioevidence-phase10-runtime \
+            -p "$RUNNER_TEMP/bioevidence-runtime" \
+            --unzip
+
+          ARCHIVE="$RUNNER_TEMP/bioevidence-runtime/BioEvidence_Phase_10_Runtime_PRIVATE.zip"
+
+          if [ -f "$ARCHIVE" ]; then
+            unzip -q "$ARCHIVE" -d "$GITHUB_WORKSPACE"
+            rm -f "$ARCHIVE"
+          elif [ -f "$RUNNER_TEMP/bioevidence-runtime/runtime/artifact_manifest.json" ]; then
+            mv "$RUNNER_TEMP/bioevidence-runtime/runtime" "$GITHUB_WORKSPACE/runtime"
+          else
+            echo "Runtime archive missing"
+            exit 1
+          fi
+
+          chmod -R a+rX runtime
+
+          test -f runtime/artifact_manifest.json
+
+          du -sh runtime
+          df -h
+
+      - name: Run real CPU integration tests
+        run: |
+          docker compose run \
+            --rm \
+            --no-deps \
+            -e BIO_RUN_LIVE=1 \
+            api \
+            python -m pytest \
+            -p no:cacheprovider \
+            --tb=no \
+            -q test_live.py
+
+      - name: Start FastAPI container
+        run: |
+          docker compose up -d --no-build api
+
+      - name: Verify actual FastAPI inference
+        run: |
+          python - <<'PY'
+          import json
+          import time
+          from urllib.request import Request, urlopen
+          from urllib.error import URLError
+
+          BASE = "http://127.0.0.1:8000"
+
+          def request(path, payload=None):
+              body = (
+                  json.dumps(payload).encode()
+                  if payload is not None else None
+              )
+
+              req = Request(
+                  BASE + path,
+                  data=body,
+                  headers={"Content-Type": "application/json"}
+              )
+
+              with urlopen(
+                  req,
+                  timeout=600 if body else 5
+              ) as response:
+                  return json.load(response)
+
+          print("Waiting for CPU models to initialize...")
+
+          for attempt in range(180):
+              try:
+                  result = request("/ready")
+
+                  if result["status"] == "ready":
+                      print("API READY")
+                      break
+
+              except (URLError, TimeoutError, ConnectionError):
+                  pass
+
+              time.sleep(5)
+
+          else:
+              raise RuntimeError("API startup timeout")
+
+          health = request("/health")
+          assert health["status"] == "ok"
+          print("HEALTH CHECK PASSED")
+
+          info = request("/api/v1/capabilities")
+
+          assert info["device"] == "cpu"
+          assert info["corpus_documents"] == 5183
+
+          print("CPU CAPABILITIES CHECK PASSED")
+
+          claim = (
+              "Physical activity has been studied "
+              "in relation to cardiovascular outcomes."
+          )
+
+          result = request(
+              "/api/v1/verify",
+              {
+                  "claim": claim,
+                  "method": "bioevidence",
+                  "include_retrieval_trace": True
+              }
+          )
+
+          assert result["claim"] == claim
+          assert result["verdict"] in (
+              "SUPPORT", "CONTRADICT", "NOINFO"
+          )
+          assert len(result["documents"]) == 3
+
+          print("REAL MODEL INFERENCE PASSED")
+          print("Verdict:", result["verdict"])
+          print("Latency:", result["latency_ms"])
+
+          print("=" * 60)
+          print("BIOEVIDENCE DOCKER VALIDATION PASSED")
+          print("=" * 60)
+          PY
+
+      - name: Container status
+        if: always()
+        run: |
+          docker compose ps || true
+
+      - name: Stop Docker containers
+        if: always()
+        run: |
+          docker compose down
