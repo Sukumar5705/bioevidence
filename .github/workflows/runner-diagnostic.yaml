@@ -1,0 +1,22 @@
+name: Runner Diagnostic
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  runner-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+
+    steps:
+      - name: Check runner
+        run: |
+          echo "GITHUB RUNNER IS WORKING"
+          uname -a
+          nproc
+          free -h
+          docker --version
+          docker compose version
