@@ -1,0 +1,650 @@
+{
+  "schema_version": 1,
+  "phase": "8A",
+  "status": "CORE_ARTIFACTS_VALIDATED",
+  "created_utc": "2026-12-30T14:43:40.408959+00:00",
+  "cpu_only": true,
+  "model_smoke": [
+    {
+      "model": "query_encoder",
+      "status": "PASS",
+      "shape": [
+        1,
+        768
+      ],
+      "seconds": 24.805,
+      "unexpected_keys": []
+    },
+    {
+      "model": "article_encoder",
+      "status": "PASS",
+      "shape": [
+        1,
+        768
+      ],
+      "seconds": 0.796,
+      "unexpected_keys": []
+    },
+    {
+      "model": "cross_encoder",
+      "status": "PASS",
+      "shape": [
+        1,
+        1
+      ],
+      "seconds": 0.85,
+      "unexpected_keys": []
+    },
+    {
+      "model": "rationale",
+      "status": "PASS",
+      "shape": [
+        1,
+        2
+      ],
+      "seconds": 2.732,
+      "unexpected_keys": [
+        "roberta.pooler.dense.bias",
+        "roberta.pooler.dense.weight"
+      ]
+    },
+    {
+      "model": "label",
+      "status": "PASS",
+      "shape": [
+        1,
+        3
+      ],
+      "seconds": 1.986,
+      "unexpected_keys": [
+        "roberta.pooler.dense.bias",
+        "roberta.pooler.dense.weight"
+      ]
+    }
+  ],
+  "validation": {
+    "corpus_documents": 5183,
+    "train_claims": 809,
+    "dev_claims": 300,
+    "bm25_shape": [
+      5183,
+      35940
+    ],
+    "faiss_vectors": 5183,
+    "faiss_dimension": 768,
+    "faiss_every_vector_matches": true,
+    "document_id_alignment": true,
+    "model_weight_hashes_verified": true
+  },
+  "metadata": {
+    "original_observed": 2803,
+    "original_unknown": 2380,
+    "original_ambiguous": 0,
+    "enriched_rows": 4650,
+    "enriched_years": 3922,
+    "reference_citations_checked": 15224,
+    "policy_source": "Phase 6 notebook lock",
+    "final_policy_confirmed": false,
+    "ranking_parity": "PENDING: recover exact original authority ranking formula and full metadata in Phase 8B"
+  },
+  "runtime_dependencies": {
+    "torch": "2.11.0+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "0.36.0",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "safetensors": "0.8.0",
+    "faiss": "1.16.1",
+    "python": "3.13.18"
+  },
+  "files": [
+    {
+      "target": "data/corpus.jsonl",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/data/corpus.jsonl",
+      "bytes": 8307875,
+      "sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "data/claims_train.jsonl",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/data/claims_train.jsonl",
+      "bytes": 175616,
+      "sha256": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+      "expected_sha256": null,
+      "kind": "benchmark"
+    },
+    {
+      "target": "data/claims_dev.jsonl",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/data/claims_dev.jsonl",
+      "bytes": 65007,
+      "sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+      "expected_sha256": null,
+      "kind": "benchmark"
+    },
+    {
+      "target": "audit/phase3_corpus.jsonl",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/data/corpus.jsonl",
+      "bytes": 8289527,
+      "sha256": "bccb659d55c2df5a183a5e6ab1bc6bd4fd69f267a41202957d302644c46b0f87",
+      "expected_sha256": null,
+      "kind": "audit"
+    },
+    {
+      "target": "indexes/document_ids.npy",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/data/document_ids.npy",
+      "bytes": 41592,
+      "sha256": "a061683083d202463241f7fe857a66ce8983e6a99f637cc961b9b6a0bb16f8a8",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "indexes/bm25_index.npz",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/indexes/bm25_index.npz",
+      "bytes": 3320407,
+      "sha256": "86c15e8407f5608dbafdebaa1dd3038a2466605ab2731d61646e38e3dbbc6b72",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "indexes/bm25_vocabulary.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/indexes/bm25_vocabulary.json",
+      "bytes": 733614,
+      "sha256": "d5436f97fee4bb495edb6f76bcfc0d9c1444be721297964dd4c97a07ca003808",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "indexes/medcpt_articles.faiss",
+      "dataset": "bioevidence-phase3-gpu",
+      "source_relative": "BioEvidence_Phase_03_GPU/indexes/medcpt_articles.faiss",
+      "bytes": 15922221,
+      "sha256": "6fb9c7ba507936202c25b66388b3e151b76a2c8d1e798d7bd1fbe52517d818aa",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "audit/dense_document_ids.npy",
+      "dataset": "bioevidence-phase3-gpu",
+      "source_relative": "BioEvidence_Phase_03_GPU/embeddings/document_ids.npy",
+      "bytes": 41592,
+      "sha256": "a061683083d202463241f7fe857a66ce8983e6a99f637cc961b9b6a0bb16f8a8",
+      "expected_sha256": null,
+      "kind": "audit"
+    },
+    {
+      "target": "audit/article_embeddings.npy",
+      "dataset": "bioevidence-phase3-gpu",
+      "source_relative": "BioEvidence_Phase_03_GPU/embeddings/article_embeddings.npy",
+      "bytes": 15922304,
+      "sha256": "f3dc30e064b5c20ee070ae89549b9f8fe53bfffad9cb2ed9af88ad3c26fee3d0",
+      "expected_sha256": null,
+      "kind": "audit"
+    },
+    {
+      "target": "config/phase3_config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/phase3_config.json",
+      "bytes": 607,
+      "sha256": "355ed24fd2e3efccc072bc071cb571f55992057093477626fe707226ed1c3f7d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "config/model_sources.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/model_sources.json",
+      "bytes": 1370,
+      "sha256": "6e1a9a2fda62b8c249793d153e141e2172f8831aa2afc37d12201507afbcb448",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "config/phase5_config.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/phase5_config.json",
+      "bytes": 1137,
+      "sha256": "16baf079616524f891ba677e6e407722359713bb23e15c8bb59c604ae53f9f14",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "config/verification_model_sources.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/verification_model_sources.json",
+      "bytes": 1009,
+      "sha256": "e4f496d336fc3bb77f1ba349a2610e5f8a1df490a43112682240364c5f2c6086",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "audit/phase5_manifest.json",
+      "dataset": "bioevidence-phase5-final",
+      "source_relative": "BioEvidence_Phase_05_Final/phase5_manifest.json",
+      "bytes": 70813,
+      "sha256": "b5c5e61a8ad465c9c94e948d5150a3daf3717088e5bd2b194ede4f1f7f3ae688",
+      "expected_sha256": null,
+      "kind": "audit"
+    },
+    {
+      "target": "audit/official_evaluation_metrics.csv",
+      "dataset": "bioevidence-phase5-final",
+      "source_relative": "BioEvidence_Phase_05_Final/metrics/official_evaluation_metrics.csv",
+      "bytes": 9069,
+      "sha256": "b341149dd14acb40d1e2c48386179b7f6cc21fa1846da7668a798562608c4897",
+      "expected_sha256": null,
+      "kind": "audit"
+    },
+    {
+      "target": "reference/scifact/verisci/inference/abstract_retrieval/tfidf.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/inference/abstract_retrieval/tfidf.py",
+      "bytes": 1867,
+      "sha256": "7c210df2baaa6cb062d0698a537c1917f1f0e334460bb2a2a041495995708f8e",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/inference/rationale_selection/transformer.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/inference/rationale_selection/transformer.py",
+      "bytes": 3070,
+      "sha256": "14c800eb054bde42715c07bb86542da8357fab100b11268329dfd134edb933b9",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/inference/label_prediction/transformer.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/inference/label_prediction/transformer.py",
+      "bytes": 2933,
+      "sha256": "5dfa3f059268bc44512ffaf2889766db2ebd0f429602aebc8962d46c80933d63",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/inference/merge_predictions.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/inference/merge_predictions.py",
+      "bytes": 2300,
+      "sha256": "76dcfc66794b5ca2699fb0966b28a36fe21ab9cda320b4d06f548107da83258d",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/evaluate/pipeline.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/evaluate/pipeline.py",
+      "bytes": 1380,
+      "sha256": "6003cf8b258abaaad4934996d9ac5c4ebd4e15f1cf2ea6b133053bf7f9be1b1d",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/evaluate/lib/__init__.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/evaluate/lib/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/evaluate/lib/data.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/evaluate/lib/data.py",
+      "bytes": 8911,
+      "sha256": "b413aedc068d980520e9a54870591738d9833ca6e24614742ad070b7edcc3ca5",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "reference/scifact/verisci/evaluate/lib/metrics.py",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/verisci/evaluate/lib/metrics.py",
+      "bytes": 5738,
+      "sha256": "ffda621f72cf3f1c557cc88be1e02fdee49b3966f5892f9f08db49f1ed29200b",
+      "expected_sha256": null,
+      "kind": "reference"
+    },
+    {
+      "target": "models/query_encoder/config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/config.json",
+      "bytes": 608,
+      "sha256": "3fea00b31d018d676d6b7e2f6cddcfe1abc69bcb88f5f09f51b848212e1671d1",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/tokenizer_config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/tokenizer_config.json",
+      "bytes": 1488,
+      "sha256": "cabeefb4bbba68c42d40a56bfc1e73dd2e5dfb6e0ca90a66349519c375452d1e",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/special_tokens_map.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/special_tokens_map.json",
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/vocab.txt",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/vocab.txt",
+      "bytes": 226150,
+      "sha256": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/tokenizer.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/tokenizer.json",
+      "bytes": 706277,
+      "sha256": "6e046044df8a2fcedb10607075dca187cae61d806c0d80a96c5b81017edc90c9",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/added_tokens.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/added_tokens.json",
+      "bytes": 74,
+      "sha256": "691a5ce0135045c12b8410af8d472ff8de864094df40ac9af418d6c644c7588d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/query_encoder/model.safetensors",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/query_encoder/model.safetensors",
+      "bytes": 437951328,
+      "sha256": "19d78c0d5eaee2f81e6c47c5425bbadcc0c6af016cbb5da4a000d64e59d6e342",
+      "expected_sha256": "19d78c0d5eaee2f81e6c47c5425bbadcc0c6af016cbb5da4a000d64e59d6e342",
+      "kind": "weight"
+    },
+    {
+      "target": "models/article_encoder/config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/config.json",
+      "bytes": 608,
+      "sha256": "3fea00b31d018d676d6b7e2f6cddcfe1abc69bcb88f5f09f51b848212e1671d1",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/tokenizer_config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/tokenizer_config.json",
+      "bytes": 1488,
+      "sha256": "cabeefb4bbba68c42d40a56bfc1e73dd2e5dfb6e0ca90a66349519c375452d1e",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/special_tokens_map.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/special_tokens_map.json",
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/vocab.txt",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/vocab.txt",
+      "bytes": 226150,
+      "sha256": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/tokenizer.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/tokenizer.json",
+      "bytes": 706277,
+      "sha256": "6e046044df8a2fcedb10607075dca187cae61d806c0d80a96c5b81017edc90c9",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/added_tokens.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/added_tokens.json",
+      "bytes": 74,
+      "sha256": "691a5ce0135045c12b8410af8d472ff8de864094df40ac9af418d6c644c7588d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/article_encoder/model.safetensors",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/article_encoder/model.safetensors",
+      "bytes": 437951328,
+      "sha256": "a5d5ffe4d8666c1d0aa15f371b94fc3492ca8f927e5621abd4b3ee9fc845b0f3",
+      "expected_sha256": "a5d5ffe4d8666c1d0aa15f371b94fc3492ca8f927e5621abd4b3ee9fc845b0f3",
+      "kind": "weight"
+    },
+    {
+      "target": "models/cross_encoder/config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/config.json",
+      "bytes": 741,
+      "sha256": "1f375c7e8081f043c99fdb9c80059c44ed757cce7b05d333b7f3c81b1b713a42",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/tokenizer_config.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/tokenizer_config.json",
+      "bytes": 1556,
+      "sha256": "25e63abb25f637aa24981117b13394370693dd7bc140903d95008599b3abc1a9",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/special_tokens_map.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/special_tokens_map.json",
+      "bytes": 228,
+      "sha256": "cb63d0cbbf45160dc9cd786a257759593b798ae0c72957011016dbc3972df4e4",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/vocab.txt",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/vocab.txt",
+      "bytes": 226150,
+      "sha256": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/tokenizer.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/tokenizer.json",
+      "bytes": 706277,
+      "sha256": "6e046044df8a2fcedb10607075dca187cae61d806c0d80a96c5b81017edc90c9",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/added_tokens.json",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/added_tokens.json",
+      "bytes": 74,
+      "sha256": "691a5ce0135045c12b8410af8d472ff8de864094df40ac9af418d6c644c7588d",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/cross_encoder/pytorch_model.bin",
+      "dataset": "bioevidence-phase3-cpu",
+      "source_relative": "BioEvidence_Phase_03/models/cross_encoder/pytorch_model.bin",
+      "bytes": 437998062,
+      "sha256": "61d5ccd48869e03500544525fc231641d7daa9ba267b202c82724750038dc1e0",
+      "expected_sha256": "61d5ccd48869e03500544525fc231641d7daa9ba267b202c82724750038dc1e0",
+      "kind": "weight"
+    },
+    {
+      "target": "models/rationale/config.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/config.json",
+      "bytes": 1250,
+      "sha256": "82ff8d0621331694afc330ad52fabcc906c2cbae90f52044a90b85beb52827e4",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/rationale/tokenizer_config.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/tokenizer_config.json",
+      "bytes": 16,
+      "sha256": "166192c1eddba8386458140c441b2ac5cd6160249337bf8c72af8541215b5979",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/rationale/special_tokens_map.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/special_tokens_map.json",
+      "bytes": 150,
+      "sha256": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/rationale/vocab.json",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/vocab.json",
+      "bytes": 898822,
+      "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/rationale/merges.txt",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/merges.txt",
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/rationale/pytorch_model.bin",
+      "dataset": "bioevidence-phase5-cpu",
+      "source_relative": "BioEvidence_Phase_05_CPU/models/rationale_roberta_large_scifact/pytorch_model.bin",
+      "bytes": 1425744872,
+      "sha256": "1a2819bb09062fd80cd312448e18c742b897b13eab5f6d3b53d3cfbbf96bf3e3",
+      "expected_sha256": "1a2819bb09062fd80cd312448e18c742b897b13eab5f6d3b53d3cfbbf96bf3e3",
+      "kind": "weight"
+    },
+    {
+      "target": "models/label/config.json",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/config.json",
+      "bytes": 1288,
+      "sha256": "87329d5d46509e560cd0e5e01938ee499f6644686bd483c878875bc6a9ce1214",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/label/tokenizer_config.json",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/tokenizer_config.json",
+      "bytes": 166,
+      "sha256": "36557a021e64d222c7ff0fef5369bc87ae6e0780264af0f35d8c6461cf106577",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/label/special_tokens_map.json",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/special_tokens_map.json",
+      "bytes": 150,
+      "sha256": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/label/vocab.json",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/vocab.json",
+      "bytes": 898822,
+      "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/label/merges.txt",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/merges.txt",
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "expected_sha256": null,
+      "kind": "data"
+    },
+    {
+      "target": "models/label/pytorch_model.bin",
+      "dataset": "bioevidence-phase2-cpu",
+      "source_relative": "BioEvidence/scifact/model/label_roberta_large_fever_scifact/pytorch_model.bin",
+      "bytes": 1425748974,
+      "sha256": "bec239935fe840d845575233aed42913f315d828d19a7cc5444654ceecb626f3",
+      "expected_sha256": "bec239935fe840d845575233aed42913f315d828d19a7cc5444654ceecb626f3",
+      "kind": "weight"
+    },
+    {
+      "target": "metadata/authority_4b.csv",
+      "dataset": null,
+      "source_relative": null,
+      "bytes": 1088569,
+      "sha256": "93aef4487cb71dc90e2856e3f3e150680cf3207a4478685dbc0dda9bb4e31a3f",
+      "expected_sha256": null,
+      "kind": "generated"
+    },
+    {
+      "target": "metadata/authority_original_observed.json",
+      "dataset": null,
+      "source_relative": null,
+      "bytes": 2192332,
+      "sha256": "474e9324274f22d63190a13aae8aa744ad3bb67f1cd5c59715b03592d41bf3d1",
+      "expected_sha256": null,
+      "kind": "generated"
+    },
+    {
+      "target": "config/locked_policy.json",
+      "dataset": null,
+      "source_relative": null,
+      "bytes": 170,
+      "sha256": "d8468b03db8cf5935c4c8451f3cfab4d6d8d4fe662df38a9cda6e774948b561c",
+      "expected_sha256": null,
+      "kind": "generated"
+    }
+  ],
+  "parity_status": "NOT_TESTED",
+  "pending": [
+    "Exact original authority ranking and complete metadata",
+    "Exact verifier input formatting and decision parity against Phase 7",
+    "Live FastAPI endpoint, latency and pytest tests"
+  ],
+  "bundle_mode": "lightweight_external_weights"
+}

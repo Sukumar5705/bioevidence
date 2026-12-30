@@ -1,0 +1,32 @@
+{
+  "phase": 10,
+  "source_checks": "PASSED",
+  "phase9": "PASSED",
+  "docker": "NOT_RUN_DOCKER_UNAVAILABLE",
+  "runtime_exported": true,
+  "source_hashes": {
+    "Dockerfile": "d753c98d65cd6c95010457eaa78fc3e0d88a2f2cfcb09c6e31e9f259c0b584f0",
+    "compose.yaml": "cce28a968f426aea5a69512782281cf2f9f787e8c662671292c1362f84c52450",
+    ".gitignore": "4ce1afa06d05d6efd771c2dbbac6a37aa708622f5cd7de9bf25df54079ff3818",
+    "artifacts.py": "0a7c2554c94f2efe99bb996afc82f03149c5e8f0bf94294f22fe096656bfcf95",
+    "test_api.py": "e10f24e28eb998a78d089b55d2ec61c2440f958765d537ac4b1fd233da5dc5c0",
+    "TESTING.md": "1c9ed9bfd0e4bb7fd45aee15378c95e05dcefb3da39af4aa8e2bd36b527dcce2",
+    "test_live.py": "7720a1c17e29464bce4845bb79e5d77d980f9dd440a7872054edb4a1beee33e7",
+    "artifact_manifest.json": "2af28a1acffd29d37d79586c4cdf2806c893c8e1c7d5ecf7722401726af50de7",
+    "schemas.py": "7339c2fa60e5bc2ac6b84d8399ede54f95503fc4fc61c782ca7cb93d26a33335",
+    "phase9_summary.json": "9de313f168de30fc48ca2cd454c7aeeb20a090a2cb0b663ede19aa35625d4b77",
+    "test_regression.py": "96cec2b947e8e46e11e8f889379146efcbd1710fb057308f42c5a6b95624c2d5",
+    ".dockerignore": "6beade5373a1b5d72bc76d47807e1ee5116c4e6e60d7cc2c5412797e58fe5c41",
+    "service.py": "cea0b72a8bfaf6e6389a5f05bfd1dc5d7cef985a8a6ca638945e364a16e51b85",
+    "engine.py": "88cef1929074e83b32c22c264ece7f4ad90bd000cc1fbaa26e89fa63159df30c",
+    "README.md": "a7c110ad9b7473cfdee657bfa10e052322d09b44268b2e9aa49667ad60f4af8a",
+    "engine_config.json": "6e122f7e3af906dab93d8261c136a3a22368d5df64c97f6e15dc19cb454c93ac",
+    "test_core.py": "4fe12bf13e688b1b83f43fa4fbd336d465a76943d79fb79d431edabeed82551d",
+    "requirements.txt": "28e2b08ff26b511b163da157c0ed2ef2e4791c226e4d99338d0fbb04b85b8952",
+    "requirements-dev.txt": "cd704ee23ea4171c534e5aa4fb6722d8ab4c78c1033cf4bf34a90b033627a6d7",
+    "pytest.ini": "20aede9b51d3ce87b1f09d1e2e127d0910f9e0fd89ebac8524fb9201341795f1",
+    "requirements-docker.txt": "35d2540c3ac9910934864cdaa985b120d6142a3860d344483eba5538bbbb8358",
+    "verify_docker.py": "73358877df30bad868485545b9ddc8f851c52b2a5d2c5e63fb17e2ea14568eab",
+    "DOCKER.md": "d8f3c2901fca3feec9b218797be490e7e3cc20ed39f9e5d4a6887c9522b3f261"
+  }
+}

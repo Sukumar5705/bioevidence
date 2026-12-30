@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "fast_cases": 39,
+  "live_cases": 5,
+  "passed": 44,
+  "live_requested": true,
+  "fast_exit": 0,
+  "live_exit": 0,
+  "returned_citations_checked_if_live_passed": 6,
+  "requests_with_conflicts": 0
+}
