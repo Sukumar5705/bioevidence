@@ -1,0 +1,17 @@
+runtime/
+.git/
+.github/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+evaluation/
+notebooks/
+docs/
+*.zip
+*.tar.gz
+*.log
+.env
+.env.*
+kaggle.json
