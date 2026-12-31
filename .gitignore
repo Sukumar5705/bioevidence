@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Runtime artifacts
+runtime/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.faiss
+*.index
+
+# Archives
+*.zip
+*.tar.gz
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
