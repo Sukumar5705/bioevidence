@@ -74,3 +74,53 @@ class Regression(unittest.TestCase):
             a,b=[c.post("/api/v1/verify",json={"claim":s}).json() for s in ("First","Second")]
             self.assertNotEqual(a["request_id"],b["request_id"])
             self.assertEqual([a["claim"],b["claim"]],["First","Second"])
+
+
+def test_verisci_evidence_first_input_order():
+    from engine import TorchBackend
+
+    backend = TorchBackend.__new__(TorchBackend)
+    calls = []
+
+    def fake_forward(
+        name, first, second=None,
+        maxlen=512, dimension=1
+    ):
+        calls.append(
+            (name, first, second, dimension)
+        )
+        return calls
+
+    backend._forward = fake_forward
+
+    claim = "Example biomedical claim."
+    evidence = ["Example evidence sentence."]
+
+    backend._verify_logits(
+        "rationale", claim, evidence, 2
+    )
+
+    backend._verify_logits(
+        "label", claim, evidence, 3
+    )
+
+    assert calls == [
+        (
+            "rationale",
+            evidence,
+            [claim],
+            2
+        ),
+        (
+            "label",
+            evidence,
+            [claim],
+            3
+        )
+    ]
+
+    assert backend.join_evidence(
+        ["First sentence.", "Second sentence."]
+    ) == "First sentence. Second sentence."
+
+
