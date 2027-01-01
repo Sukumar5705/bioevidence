@@ -1,7 +1,10 @@
 {
   "metadata_mode": "original_observed",
-  "verifier_order": "claim_first",
+  "verifier_order": "evidence_first",
   "cpu_threads": 4,
   "batch_size": 4,
-  "model_formatting_parity": "diagnostic only"
+  "model_formatting_parity": "diagnostic only",
+  "rationale_input_order": "evidence_first",
+  "label_input_order": "evidence_first",
+  "evidence_join": "space"
 }

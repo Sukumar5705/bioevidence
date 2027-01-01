@@ -1,0 +1,367 @@
+ Image bioevidence-phase11j-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 516B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.31kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#3 DONE 0.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 201B done
+#4 DONE 0.0s
+
+#5 [1/8] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#5 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#5 ...
+
+#6 [internal] load build context
+#6 transferring context: 84.19kB done
+#6 DONE 0.1s
+
+#5 [1/8] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#5 sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 248B / 248B 0.1s done
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 0B / 16.04MB 0.3s
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0B / 3.34MB 0.2s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 0B / 28.25MB 0.2s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 6.29MB / 28.25MB 0.8s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 11.53MB / 28.25MB 0.9s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 4.19MB / 16.04MB 1.2s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 13.63MB / 28.25MB 1.1s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 7.34MB / 16.04MB 1.4s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 8.39MB / 16.04MB 1.5s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 9.44MB / 16.04MB 1.7s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 10.49MB / 16.04MB 1.8s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 16.78MB / 28.25MB 1.8s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 19.92MB / 28.25MB 2.0s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 24.12MB / 28.25MB 2.1s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 11.53MB / 16.04MB 2.4s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 14.68MB / 16.04MB 2.6s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 15.73MB / 16.04MB 3.0s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 26.21MB / 28.25MB 2.9s
+#5 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 16.04MB / 16.04MB 3.2s done
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0B / 3.34MB 5.3s
+#5 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 28.25MB / 28.25MB 6.4s done
+#5 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200
+#5 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 1.1s done
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0B / 3.34MB 10.4s
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0B / 3.34MB 15.5s
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0B / 3.34MB 20.6s
+#5 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 3.34MB / 3.34MB 22.0s done
+#5 extracting sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99
+#5 extracting sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0.1s done
+#5 DONE 22.3s
+
+#5 [1/8] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#5 extracting sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84
+#5 extracting sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 0.7s done
+#5 DONE 23.0s
+
+#5 [1/8] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#5 extracting sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 0.0s done
+#5 DONE 23.0s
+
+#7 [2/8] WORKDIR /app
+#7 DONE 0.7s
+
+#8 [3/8] RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 ca-certificates && rm -rf /var/lib/apt/lists/* && useradd -m -u 10001 appuser
+#8 0.329 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#8 0.342 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#8 0.342 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#8 0.424 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#8 0.544 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#8 0.562 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [395 kB]
+#8 1.808 Fetched 9433 kB in 1s (6318 kB/s)
+#8 1.808 Reading package lists...
+#8 2.553 Reading package lists...
+#8 3.319 Building dependency tree...
+#8 3.503 Reading state information...
+#8 3.790 ca-certificates is already the newest version (20250419~deb12u2).
+#8 3.790 The following NEW packages will be installed:
+#8 3.792   libgomp1
+#8 3.826 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#8 3.826 Need to get 116 kB of archives.
+#8 3.826 After this operation, 319 kB of additional disk space will be used.
+#8 3.826 Get:1 http://deb.debian.org/debian bookworm/main amd64 libgomp1 amd64 12.2.0-14+deb12u1 [116 kB]
+#8 3.976 debconf: delaying package configuration, since apt-utils is not installed
+#8 4.012 Fetched 116 kB in 0s (5048 kB/s)
+#8 4.037 Selecting previously unselected package libgomp1:amd64.
+#8 4.037 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6701 files and directories currently installed.)
+#8 4.046 Preparing to unpack .../libgomp1_12.2.0-14+deb12u1_amd64.deb ...
+#8 4.052 Unpacking libgomp1:amd64 (12.2.0-14+deb12u1) ...
+#8 4.096 Setting up libgomp1:amd64 (12.2.0-14+deb12u1) ...
+#8 4.105 Processing triggers for libc-bin (2.36-9+deb12u15) ...
+#8 DONE 4.2s
+
+#9 [4/8] COPY requirements-docker.txt .
+#9 DONE 0.1s
+
+#10 [5/8] RUN python -m pip install --no-cache-dir torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu && python -m pip install --no-cache-dir -r requirements-docker.txt && python -m pip check
+#10 2.127 Looking in indexes: https://download.pytorch.org/whl/cpu
+#10 2.439 Collecting torch==2.8.0
+#10 2.635   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (29 kB)
+#10 2.740 Collecting filelock (from torch==2.8.0)
+#10 2.802   Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+#10 2.835 Collecting typing-extensions>=4.10.0 (from torch==2.8.0)
+#10 2.840   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 2.875 Collecting sympy>=1.13.3 (from torch==2.8.0)
+#10 2.880   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#10 2.927 Collecting networkx (from torch==2.8.0)
+#10 2.932   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+#10 2.947 Collecting jinja2 (from torch==2.8.0)
+#10 2.953   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 3.002 Collecting fsspec (from torch==2.8.0)
+#10 3.007   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#10 3.038 Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.8.0)
+#10 3.043   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#10 3.144 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.8.0)
+#10 3.151   Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 3.248 Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl (184.1 MB)
+#10 4.536    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 184.1/184.1 MB 120.9 MB/s eta 0:00:00
+#10 4.541 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#10 4.623    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 79.4 MB/s eta 0:00:00
+#10 4.628 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 4.631    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 218.6 MB/s eta 0:00:00
+#10 4.636 Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+#10 4.642    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 250.4/250.4 kB 119.1 MB/s eta 0:00:00
+#10 4.648 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#10 4.653    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 221.7/221.7 kB 112.8 MB/s eta 0:00:00
+#10 4.660 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 4.663    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 177.7 MB/s eta 0:00:00
+#10 4.668 Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+#10 4.699    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 73.1 MB/s eta 0:00:00
+#10 4.705 Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 4.710 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#10 4.720    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 86.4 MB/s eta 0:00:00
+#10 5.820 Installing collected packages: mpmath, typing-extensions, sympy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+#10 28.66 Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 sympy-1.14.0 torch-2.8.0+cpu typing-extensions-4.16.0
+#10 28.66 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 32.38 Collecting numpy==2.2.6 (from -r requirements-docker.txt (line 1))
+#10 32.45   Downloading numpy-2.2.6-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+#10 32.46      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.0/62.0 kB 4.5 MB/s eta 0:00:00
+#10 32.80 Collecting scipy==1.15.3 (from -r requirements-docker.txt (line 2))
+#10 32.81   Downloading scipy-1.15.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#10 32.81      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.0/62.0 kB 21.1 MB/s eta 0:00:00
+#10 33.04 Collecting scikit-learn==1.6.1 (from -r requirements-docker.txt (line 3))
+#10 33.04   Downloading scikit_learn-1.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+#10 33.17 Collecting faiss-cpu==1.11.0 (from -r requirements-docker.txt (line 4))
+#10 33.18   Downloading faiss_cpu-1.11.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (4.8 kB)
+#10 33.34 Collecting transformers==4.57.6 (from -r requirements-docker.txt (line 5))
+#10 33.35   Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+#10 33.36      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.0/44.0 kB 174.1 MB/s eta 0:00:00
+#10 33.64 Collecting tokenizers==0.22.2 (from -r requirements-docker.txt (line 6))
+#10 33.65   Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+#10 33.84 Collecting huggingface-hub==0.36.0 (from -r requirements-docker.txt (line 7))
+#10 33.85   Downloading huggingface_hub-0.36.0-py3-none-any.whl.metadata (14 kB)
+#10 34.16 Collecting safetensors==0.6.2 (from -r requirements-docker.txt (line 8))
+#10 34.17   Downloading safetensors-0.6.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#10 34.38 Collecting fastapi==0.115.12 (from -r requirements-docker.txt (line 9))
+#10 34.38   Downloading fastapi-0.115.12-py3-none-any.whl.metadata (27 kB)
+#10 34.66 Collecting pydantic==2.11.7 (from -r requirements-docker.txt (line 10))
+#10 34.67   Downloading pydantic-2.11.7-py3-none-any.whl.metadata (67 kB)
+#10 34.67      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68.0/68.0 kB 162.4 MB/s eta 0:00:00
+#10 34.79 Collecting uvicorn==0.34.3 (from -r requirements-docker.txt (line 11))
+#10 34.80   Downloading uvicorn-0.34.3-py3-none-any.whl.metadata (6.5 kB)
+#10 34.90 Collecting httpx==0.28.1 (from -r requirements-docker.txt (line 12))
+#10 34.90   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#10 35.05 Collecting pytest==8.4.1 (from -r requirements-docker.txt (line 13))
+#10 35.05   Downloading pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#10 35.33 Collecting joblib>=1.2.0 (from scikit-learn==1.6.1->-r requirements-docker.txt (line 3))
+#10 35.34   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+#10 35.42 Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.6.1->-r requirements-docker.txt (line 3))
+#10 35.43   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#10 35.45 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from faiss-cpu==1.11.0->-r requirements-docker.txt (line 4)) (26.4)
+#10 35.78 Requirement already satisfied: filelock in /usr/local/lib/python3.11/site-packages (from transformers==4.57.6->-r requirements-docker.txt (line 5)) (4.6.1)
+#10 35.96 Collecting pyyaml>=5.1 (from transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 35.96   Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 37.00 Collecting regex!=2019.12.17 (from transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 37.01   Downloading regex-2026.12.32-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+#10 37.01      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.3/42.3 kB 213.9 MB/s eta 0:00:00
+#10 37.13 Collecting requests (from transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 37.13   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#10 37.28 Collecting tqdm>=4.27 (from transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 37.29   Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+#10 37.29      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.2/57.2 kB 185.6 MB/s eta 0:00:00
+#10 37.44 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.11/site-packages (from huggingface-hub==0.36.0->-r requirements-docker.txt (line 7)) (2026.9.0)
+#10 37.46 Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/lib/python3.11/site-packages (from huggingface-hub==0.36.0->-r requirements-docker.txt (line 7)) (4.16.0)
+#10 37.61 Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub==0.36.0->-r requirements-docker.txt (line 7))
+#10 37.61   Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+#10 37.79 Collecting starlette<0.47.0,>=0.40.0 (from fastapi==0.115.12->-r requirements-docker.txt (line 9))
+#10 37.79   Downloading starlette-0.46.2-py3-none-any.whl.metadata (6.2 kB)
+#10 38.04 Collecting annotated-types>=0.6.0 (from pydantic==2.11.7->-r requirements-docker.txt (line 10))
+#10 38.05   Downloading annotated_types-0.9.0-py3-none-any.whl.metadata (15 kB)
+#10 39.45 Collecting pydantic-core==2.33.2 (from pydantic==2.11.7->-r requirements-docker.txt (line 10))
+#10 39.45   Downloading pydantic_core-2.33.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+#10 39.53 Collecting typing-inspection>=0.4.0 (from pydantic==2.11.7->-r requirements-docker.txt (line 10))
+#10 39.54   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 39.65 Collecting click>=7.0 (from uvicorn==0.34.3->-r requirements-docker.txt (line 11))
+#10 39.65   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 39.73 Collecting h11>=0.8 (from uvicorn==0.34.3->-r requirements-docker.txt (line 11))
+#10 39.74   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 39.85 Collecting anyio (from httpx==0.28.1->-r requirements-docker.txt (line 12))
+#10 39.86   Downloading anyio-4.17.0-py3-none-any.whl.metadata (4.2 kB)
+#10 39.96 Collecting certifi (from httpx==0.28.1->-r requirements-docker.txt (line 12))
+#10 39.96   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#10 40.06 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements-docker.txt (line 12))
+#10 40.06   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#10 40.15 Collecting idna (from httpx==0.28.1->-r requirements-docker.txt (line 12))
+#10 40.16   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 40.25 Collecting iniconfig>=1 (from pytest==8.4.1->-r requirements-docker.txt (line 13))
+#10 40.26   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#10 40.35 Collecting pluggy<2,>=1.5 (from pytest==8.4.1->-r requirements-docker.txt (line 13))
+#10 40.35   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#10 40.45 Collecting pygments>=2.7.2 (from pytest==8.4.1->-r requirements-docker.txt (line 13))
+#10 40.46   Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+#10 40.67 Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn==1.6.1->-r requirements-docker.txt (line 3))
+#10 40.68   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+#10 41.09 Collecting charset_normalizer<4,>=2 (from requests->transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 41.09   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#10 41.09      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 138.3 MB/s eta 0:00:00
+#10 41.23 Collecting urllib3<3,>=1.26 (from requests->transformers==4.57.6->-r requirements-docker.txt (line 5))
+#10 41.23   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+#10 41.28 Downloading numpy-2.2.6-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+#10 41.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 72.5 MB/s eta 0:00:00
+#10 41.52 Downloading scipy-1.15.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+#10 41.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 80.1 MB/s eta 0:00:00
+#10 41.99 Downloading scikit_learn-1.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.5 MB)
+#10 42.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.5/13.5 MB 90.5 MB/s eta 0:00:00
+#10 42.15 Downloading faiss_cpu-1.11.0-cp311-cp311-manylinux_2_28_x86_64.whl (31.3 MB)
+#10 42.55    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31.3/31.3 MB 88.0 MB/s eta 0:00:00
+#10 42.56 Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+#10 42.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 85.1 MB/s eta 0:00:00
+#10 42.71 Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+#10 42.74    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 104.6 MB/s eta 0:00:00
+#10 42.75 Downloading huggingface_hub-0.36.0-py3-none-any.whl (566 kB)
+#10 42.75    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.1/566.1 kB 126.4 MB/s eta 0:00:00
+#10 42.76 Downloading safetensors-0.6.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (485 kB)
+#10 42.77    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 485.8/485.8 kB 125.6 MB/s eta 0:00:00
+#10 42.77 Downloading fastapi-0.115.12-py3-none-any.whl (95 kB)
+#10 42.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 95.2/95.2 kB 291.7 MB/s eta 0:00:00
+#10 42.78 Downloading pydantic-2.11.7-py3-none-any.whl (444 kB)
+#10 42.79    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 444.8/444.8 kB 122.3 MB/s eta 0:00:00
+#10 42.79 Downloading uvicorn-0.34.3-py3-none-any.whl (62 kB)
+#10 42.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.4/62.4 kB 197.0 MB/s eta 0:00:00
+#10 42.80 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#10 42.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 198.5 MB/s eta 0:00:00
+#10 42.81 Downloading pytest-8.4.1-py3-none-any.whl (365 kB)
+#10 42.81    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 365.5/365.5 kB 123.5 MB/s eta 0:00:00
+#10 42.82 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#10 42.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 232.9 MB/s eta 0:00:00
+#10 42.83 Downloading pydantic_core-2.33.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+#10 42.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 113.2 MB/s eta 0:00:00
+#10 42.85 Downloading annotated_types-0.9.0-py3-none-any.whl (13 kB)
+#10 42.86 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 42.86    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 239.4 MB/s eta 0:00:00
+#10 42.87 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 42.88 Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#10 42.93    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 83.8 MB/s eta 0:00:00
+#10 42.94 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#10 42.94 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+#10 42.95    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 99.5 MB/s eta 0:00:00
+#10 42.95 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#10 42.96 Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+#10 42.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 76.9 MB/s eta 0:00:00
+#10 42.98 Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#10 42.99    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.8/828.8 kB 80.5 MB/s eta 0:00:00
+#10 43.00 Downloading regex-2026.12.32-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (976 kB)
+#10 43.01    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 976.2/976.2 kB 88.2 MB/s eta 0:00:00
+#10 43.02 Downloading starlette-0.46.2-py3-none-any.whl (72 kB)
+#10 43.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.0/72.0 kB 187.9 MB/s eta 0:00:00
+#10 43.03 Downloading anyio-4.17.0-py3-none-any.whl (134 kB)
+#10 43.03    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.7/134.7 kB 85.8 MB/s eta 0:00:00
+#10 43.03 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 43.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.7/70.7 kB 161.1 MB/s eta 0:00:00
+#10 43.04 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#10 43.05 Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+#10 43.05    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.3/80.3 kB 221.6 MB/s eta 0:00:00
+#10 43.06 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 43.06 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#10 43.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 89.1 MB/s eta 0:00:00
+#10 43.07 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#10 43.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 256.3 MB/s eta 0:00:00
+#10 43.08 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#10 43.08    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 96.0 MB/s eta 0:00:00
+#10 43.09 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#10 43.09 Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+#10 43.09    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 137.4/137.4 kB 86.9 MB/s eta 0:00:00
+#10 44.51 Installing collected packages: urllib3, typing-inspection, tqdm, threadpoolctl, safetensors, regex, pyyaml, pygments, pydantic-core, pluggy, numpy, iniconfig, idna, hf-xet, h11, cloudpickle, click, charset_normalizer, certifi, annotated-types, uvicorn, scipy, requests, pytest, pydantic, joblib, httpcore, faiss-cpu, anyio, starlette, scikit-learn, huggingface-hub, httpx, tokenizers, fastapi, transformers
+#10 69.59 Successfully installed annotated-types-0.9.0 anyio-4.17.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 faiss-cpu-1.11.0 fastapi-0.115.12 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-0.36.0 idna-3.22 iniconfig-2.3.1 joblib-1.6.0 numpy-2.2.6 pluggy-1.7.0 pydantic-2.11.7 pydantic-core-2.33.2 pygments-2.21.1 pytest-8.4.1 pyyaml-6.0.5 regex-2026.12.32 requests-2.34.2 safetensors-0.6.2 scikit-learn-1.6.1 scipy-1.15.3 starlette-0.46.2 threadpoolctl-3.8.0 tokenizers-0.22.2 tqdm-4.70.2 transformers-4.57.6 typing-inspection-0.4.5 urllib3-2.8.1 uvicorn-0.34.3
+#10 69.59 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 69.73 
+#10 69.73 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#10 69.73 [notice] To update, run: pip install --upgrade pip
+#10 73.46 No broken requirements found.
+#10 DONE 77.1s
+
+#11 [6/8] COPY engine.py service.py schemas.py artifacts.py engine_config.json artifact_manifest.json ./
+#11 DONE 0.3s
+
+#12 [7/8] COPY test_core.py test_api.py test_regression.py test_live.py pytest.ini ./
+#12 DONE 0.1s
+
+#13 [8/8] RUN python -c "import torch,faiss,transformers; assert torch.version.cuda is None" && python -m pytest -p no:cacheprovider -q test_core.py test_api.py test_regression.py
+#13 7.451 ........................................                                 [100%]
+#13 7.676 =============================== warnings summary ===============================
+#13 7.676 ../usr/local/lib/python3.11/site-packages/starlette/testclient.py:37
+#13 7.676   /usr/local/lib/python3.11/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+#13 7.676     _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+#13 7.676 
+#13 7.676 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+#13 7.676 40 passed, 1 warning in 1.79s
+#13 DONE 8.3s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 78.2s done
+#14 exporting manifest sha256:7ab397a362c1ae57957fd38a6733148f9db7940448f02de12e6481895be4c1fd 0.0s done
+#14 exporting config sha256:57e8fed7564305e9a4d9f545b414c48c918305aa6cd8f2315093ca28e6a03ec6 0.0s done
+#14 exporting attestation manifest sha256:f43ae3550c9142f941a555333299934aba844aea3a320b789424ecb180ea20d1 0.0s done
+#14 exporting manifest list sha256:a37aecc101a8f3035555f852bb962da02be0526590234cf3c0c82fbf7921f61a 0.0s done
+#14 naming to docker.io/library/bioevidence-phase11j-api:latest done
+#14 unpacking to docker.io/library/bioevidence-phase11j-api:latest
+#14 unpacking to docker.io/library/bioevidence-phase11j-api:latest 17.1s done
+#14 DONE 95.4s
+
+#15 resolving provenance for metadata file
+#15 DONE 0.0s
+ Image bioevidence-phase11j-api Built 
+Image build and fast tests passed
+ Network bioevidence-phase11j_default Creating 
+ Network bioevidence-phase11j_default Created 
+ Container bioevidence-phase11j-api-run-52323e34ae18 Creating 
+ Container bioevidence-phase11j-api-run-52323e34ae18 Created 
+.....                                                                    [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.11/site-packages/starlette/testclient.py:37
+  /usr/local/lib/python3.11/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+test_live.py::test_runtime_integrity
+  /usr/local/lib/python3.11/site-packages/faiss/loader.py:49: DeprecationWarning: numpy.core._multiarray_umath is deprecated and has been renamed to numpy._core._multiarray_umath. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core._multiarray_umath.__cpu_features__.
+    from numpy.core._multiarray_umath import __cpu_features__
+
+test_live.py::test_runtime_integrity
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+test_live.py::test_runtime_integrity
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+test_live.py::test_runtime_integrity
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+5 passed, 5 warnings in 120.02s (0:02:00)
+ Container bioevidence-phase11j-api-1 Creating 
+ Container bioevidence-phase11j-api-1 Created 
+ Container bioevidence-phase11j-api-1 Starting 
+ Container bioevidence-phase11j-api-1 Started 
+CPU Docker verification passed SUPPORT {'bm25': 15.015248000054271, 'dense': 82.21889500009638, 'fusion_cross_encoder': 16202.753931000188, 'authority_and_verification': 22379.693627999586, 'policy_conflict': 0.836259000152495, 'end_to_end': 38680.53638599986}
+ Container bioevidence-phase11j-api-1 Stopping 
+ Container bioevidence-phase11j-api-1 Stopped 
+ Container bioevidence-phase11j-api-1 Removing 
+ Container bioevidence-phase11j-api-1 Removed 
+ Network bioevidence-phase11j_default Removing 
+ Network bioevidence-phase11j_default Removed 

@@ -171,9 +171,21 @@ class TorchBackend:
         text=[d["title"]+" "+" ".join(d["abstract"]) for d in docs]
         return self._forward("cross_encoder",[claim]*len(docs),text,dimension=1).ravel()
     def _verify_logits(self,name,claim,text,dim):
+        mode = 'evidence_first' if name=="rationale" else 'evidence_first'
         a,b=[claim]*len(text),text
-        if self.order=="evidence_first": a,b=b,a
+        if mode.startswith("evidence"): a,b=b,a
+        if mode not in ("claim_first","evidence_first"):
+            tok,_=self._get(name)
+            sep=tok.sep_token * (2 if "double" in mode else 1)
+            a=[x+sep+y for x,y in zip(a,b)]
+            b=None
         return self._forward(name,a,b,dimension=dim)
+
+    def join_evidence(self,sentences):
+        mode = 'space'
+        if mode=="space": return " ".join(sentences)
+        tok,_=self._get("label")
+        return (tok.sep_token*(2 if mode=="double_sep" else 1)).join(sentences)
     def rationale(self,claim,sentences):
         return self.softmax(self._verify_logits("rationale",claim,sentences,2))[:,1] if sentences else np.empty(0)
     def labels(self,claim,evidence):
@@ -250,7 +262,7 @@ class EvidenceEngine:
             doc={**candidate,"rank":rank,"title":d["title"],"citations":cites,
                  "label":"NOINFO","model_confidence":None}
             if cites:
-                label_indices.append(len(docs));evidences.append(" ".join(c["sentence_text"] for c in cites))
+                label_indices.append(len(docs));evidences.append(self.backend.join_evidence([c["sentence_text"] for c in cites]) if hasattr(self.backend,"join_evidence") else " ".join(c["sentence_text"] for c in cites))
             docs.append(doc)
         lp=self.backend.labels(claim,evidences)
         need(lp.shape==(len(evidences),3) and np.isfinite(lp).all() and ((lp>=0)&(lp<=1)).all(),"Invalid label outputs")
