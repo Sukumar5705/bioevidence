@@ -1,0 +1,156 @@
+{
+  "project": "BioEvidence",
+  "phase": "02B",
+  "status": "COMPLETED",
+  "completed_folds": 5,
+  "unique_out_of_fold_claims": 1109,
+  "independently_trained_models": 10,
+  "claim_id_leakage_detected": false,
+  "protocol": {
+    "experiment": "Budget-conscious VeriSci CV",
+    "folds": 5,
+    "epochs": 2,
+    "seed": 42,
+    "gpu_batch_size": 4,
+    "gradient_accumulation": 8,
+    "effective_batch_size": 32,
+    "max_length": 512,
+    "rationale_threshold": 0.5,
+    "max_negatives_per_document": 6,
+    "mixed_precision": "FP16",
+    "gradient_checkpointing": true,
+    "encoder_lr": 1e-05,
+    "rationale_head_lr": 0.001,
+    "label_head_lr": 1e-05,
+    "rationale_initialization": "roberta_large_base",
+    "label_initialization": "label_roberta_large_fever",
+    "label_order": [
+      "CONTRADICT",
+      "NOT_ENOUGH_INFO",
+      "SUPPORT"
+    ],
+    "checkpoint_selection": "Fixed final epoch",
+    "outer_fold_used_for_training": false,
+    "implementation": "Modern reduced-budget training loop"
+  },
+  "mean_std_metrics": [
+    {
+      "metric": "sentence_selection.precision",
+      "mean": 0.4353087110920423,
+      "std": 0.06902244876891897,
+      "minimum": 0.35331230283911674,
+      "maximum": 0.52734375,
+      "mean_std": "0.435309 \u00b1 0.069022"
+    },
+    {
+      "metric": "sentence_selection.recall",
+      "mean": 0.44699404915244284,
+      "std": 0.026130360277066802,
+      "minimum": 0.42160278745644597,
+      "maximum": 0.4753521126760563,
+      "mean_std": "0.446994 \u00b1 0.026130"
+    },
+    {
+      "metric": "sentence_selection.f1",
+      "mean": 0.4391935676062332,
+      "std": 0.041863129327060364,
+      "minimum": 0.38687392055267705,
+      "maximum": 0.5,
+      "mean_std": "0.439194 \u00b1 0.041863"
+    },
+    {
+      "metric": "sentence_label.precision",
+      "mean": 0.3863891993457351,
+      "std": 0.05744387826123976,
+      "minimum": 0.3249211356466877,
+      "maximum": 0.450199203187251,
+      "mean_std": "0.386389 \u00b1 0.057444"
+    },
+    {
+      "metric": "sentence_label.recall",
+      "mean": 0.3968105345706873,
+      "std": 0.00926257490456298,
+      "minimum": 0.38571428571428573,
+      "maximum": 0.41007194244604317,
+      "mean_std": "0.396811 \u00b1 0.009263"
+    },
+    {
+      "metric": "sentence_label.f1",
+      "mean": 0.38984326520487755,
+      "std": 0.02997882388927951,
+      "minimum": 0.3557858376511226,
+      "maximum": 0.4222222222222223,
+      "mean_std": "0.389843 \u00b1 0.029979"
+    },
+    {
+      "metric": "abstract_label_only.precision",
+      "mean": 0.5407007932323544,
+      "std": 0.045485238208368854,
+      "minimum": 0.4819277108433735,
+      "maximum": 0.5985401459854015,
+      "mean_std": "0.540701 \u00b1 0.045485"
+    },
+    {
+      "metric": "abstract_label_only.recall",
+      "mean": 0.4957399378328975,
+      "std": 0.03472545566087983,
+      "minimum": 0.4394904458598726,
+      "maximum": 0.5333333333333333,
+      "mean_std": "0.495740 \u00b1 0.034725"
+    },
+    {
+      "metric": "abstract_label_only.f1",
+      "mean": 0.5153520745098414,
+      "std": 0.0205988699954236,
+      "minimum": 0.4964028776978417,
+      "maximum": 0.5503355704697988,
+      "mean_std": "0.515352 \u00b1 0.020599"
+    },
+    {
+      "metric": "abstract_rationalized.precision",
+      "mean": 0.48838642303175933,
+      "std": 0.05873162028977793,
+      "minimum": 0.4397590361445783,
+      "maximum": 0.583941605839416,
+      "mean_std": "0.488386 \u00b1 0.058732"
+    },
+    {
+      "metric": "abstract_rationalized.recall",
+      "mean": 0.4474944905075421,
+      "std": 0.04461502094932686,
+      "minimum": 0.3885350318471338,
+      "maximum": 0.4968944099378882,
+      "mean_std": "0.447494 \u00b1 0.044615"
+    },
+    {
+      "metric": "abstract_rationalized.f1",
+      "mean": 0.4653351755771493,
+      "std": 0.04095324025989928,
+      "minimum": 0.43884892086330934,
+      "maximum": 0.5369127516778524,
+      "mean_std": "0.465335 \u00b1 0.040953"
+    }
+  ],
+  "pooled_oof_metrics": {
+    "sentence_selection": {
+      "precision": 0.42955801104972374,
+      "recall": 0.44716031631919484,
+      "f1": 0.4381824586121874
+    },
+    "sentence_label": {
+      "precision": 0.3812154696132597,
+      "recall": 0.3968368080517613,
+      "f1": 0.3888693201831631
+    },
+    "abstract_label_only": {
+      "precision": 0.5371669004207573,
+      "recall": 0.49547218628719275,
+      "f1": 0.5154777927321669
+    },
+    "abstract_rationalized": {
+      "precision": 0.485273492286115,
+      "recall": 0.4476067270375162,
+      "f1": 0.46567967698519513
+    }
+  }
+}

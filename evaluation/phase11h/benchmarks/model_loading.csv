@@ -1,0 +1,5 @@
+model,device,load_seconds
+query_encoder,cuda:0,0.38061871600001496
+cross_encoder,cuda:0,0.335620299000027
+rationale,cuda:0,1.5785177910000243
+label,cuda:0,1.2672423970000182

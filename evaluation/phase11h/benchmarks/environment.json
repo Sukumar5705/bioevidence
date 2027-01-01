@@ -1,0 +1,19 @@
+{
+  "device": "GPU",
+  "gpu_name": "Tesla T4",
+  "gpu_count_used": 1,
+  "precision": "FP32",
+  "cpu_threads": 4,
+  "batch_size": 8,
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "faiss": "1.11.0",
+  "sklearn": "1.6.1",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "metadata_mode": "original_observed",
+  "verifier_order": "claim_first",
+  "adapter_version": "gpu_fp32_v1",
+  "engine_sha256": "88cef1929074e83b32c22c264ece7f4ad90bd000cc1fbaa26e89fa63159df30c",
+  "runtime_manifest_sha256": "2af28a1acffd29d37d79586c4cdf2806c893c8e1c7d5ecf7722401726af50de7"
+}

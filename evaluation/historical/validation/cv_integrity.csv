@@ -1,0 +1,7 @@
+method,folds,unique_oof_claims,repeated_claims,status
+tfidf,5,1109,0,PASSED
+hybrid_rrf,5,1109,0,PASSED
+cross_encoder,5,1109,0,PASSED
+authority_only,5,1109,0,PASSED
+temporal_only,5,1109,0,PASSED
+bioevidence,5,1109,0,PASSED

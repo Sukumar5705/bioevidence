@@ -1,0 +1,21 @@
+{
+  "project": "BioEvidence",
+  "phase": "11H-GPU",
+  "device": "GPU",
+  "gpu": "Tesla T4",
+  "precision": "FP32",
+  "batch_size": 8,
+  "expected_claims": 300,
+  "completed_claims": 300,
+  "expected_inference_requests": 900,
+  "completed_inference_requests": 900,
+  "methods": [
+    "tfidf",
+    "cross_encoder",
+    "bioevidence"
+  ],
+  "tfidf_retrieval_parity": 300,
+  "peak_gpu_memory_gib": 3.617100715637207,
+  "benchmark_scope": "Full labeled development split",
+  "status": "COMPLETED"
+}

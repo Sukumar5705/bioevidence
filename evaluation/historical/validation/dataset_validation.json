@@ -1,0 +1,8 @@
+{
+  "corpus_documents": 5183,
+  "training_claims": 809,
+  "development_claims": 300,
+  "total_labeled_claims": 1109,
+  "train_dev_overlap": 0,
+  "status": "PASSED"
+}

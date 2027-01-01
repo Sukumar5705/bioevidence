@@ -1,0 +1,4 @@
+method,warmup_seconds,verdict
+tfidf,0.5143606209999803,NOINFO
+cross_encoder,0.8651622080000152,NOINFO
+bioevidence,0.8690501199999972,NOINFO

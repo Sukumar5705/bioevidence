@@ -1,0 +1,22 @@
+{
+  "sentence_selection": {
+    "precision": 0.641860465116279,
+    "recall": 0.3770491803278688,
+    "f1": 0.4750430292598967
+  },
+  "sentence_label": {
+    "precision": 0.5720930232558139,
+    "recall": 0.3360655737704918,
+    "f1": 0.42340791738382094
+  },
+  "abstract_label_only": {
+    "precision": 0.696,
+    "recall": 0.41626794258373206,
+    "f1": 0.5209580838323353
+  },
+  "abstract_rationalized": {
+    "precision": 0.672,
+    "recall": 0.4019138755980861,
+    "f1": 0.5029940119760479
+  }
+}

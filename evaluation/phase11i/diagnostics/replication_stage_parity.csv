@@ -1,0 +1,5 @@
+stage,mode,documents,exact_rate,nonempty_exact,sentence_agreement_f1,predicted_nonempty,reference_nonempty,join_mode,confidence_mae
+rationale,claim_first,1274,0.695447409733124,0.22955145118733508,0.46954986760812,315.0,379.0,,
+rationale,evidence_first,1274,0.9992150706436421,0.9973614775725593,0.9991755976916735,379.0,379.0,,
+label,claim_first,379,0.47229551451187335,,,,,space,0.17173138363065693
+label,evidence_first,379,1.0,,,,,space,0.00037145913433588273

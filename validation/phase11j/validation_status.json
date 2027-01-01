@@ -1,0 +1,35 @@
+{
+  "phase": "11J",
+  "date": "2027-01-01",
+  "status": "PASSED",
+  "source": "User-supplied Cloud Shell console transcript; not independently rerun here",
+  "cpu_image_build": "PASSED",
+  "fast_pytest": {
+    "passed": 40,
+    "failed": 0,
+    "warnings": 1,
+    "seconds": 1.79
+  },
+  "live_pytest": {
+    "passed": 5,
+    "failed": 0,
+    "warnings": 5,
+    "seconds": 120.02
+  },
+  "total_passed": 45,
+  "validation_exit_code": 0,
+  "runtime_files_verified": 36,
+  "corpus_documents": 5183,
+  "model_count": 4,
+  "docker_smoke": {
+    "verdict": "SUPPORT",
+    "seconds": 38.680536386
+  },
+  "manual_api": {
+    "claim_id": 51,
+    "verdict": "CONTRADICT",
+    "end_to_end_seconds": 23.362691994
+  },
+  "exact_historical_parity": false,
+  "reviewer_runtime_access_verified": false
+}

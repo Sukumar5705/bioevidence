@@ -1,0 +1,11 @@
+claim_id,claim,verdict,decision_status,conflict_detected,conflict_pairs
+51,ALDH1 expression is associated with better breast cancer outcomes.,NOINFO,CONFLICT_ABSTAIN,True,1
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,NOINFO,CONFLICT_ABSTAIN,True,1
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,NOINFO,CONFLICT_ABSTAIN,True,1
+501,Headaches are not correlated with cognitive impairment.,NOINFO,CONFLICT_ABSTAIN,True,1
+549,IRG1 has antiviral effects against neurotropic viruses.,NOINFO,CONFLICT_ABSTAIN,True,1
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,NOINFO,CONFLICT_ABSTAIN,True,2
+921,Participating in six months of physical activity improves cognitive functioning.,NOINFO,CONFLICT_ABSTAIN,True,1
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,NOINFO,CONFLICT_ABSTAIN,True,1
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,NOINFO,CONFLICT_ABSTAIN,True,1
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,NOINFO,CONFLICT_ABSTAIN,True,1

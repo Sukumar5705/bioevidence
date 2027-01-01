@@ -1,1 +1,464 @@
-{"request_id":"50a1f104-c239-42d3-8dd8-4e5676da0987","claim":"ALDH1 expression is associated with better breast cancer outcomes.","method":"bioevidence","metadata_mode":"original_observed","verdict":"CONTRADICT","decision_status":"CONTRADICTING_EVIDENCE_FOUND","documents":[{"doc_id":45638119,"rank":1,"title":"ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.","label":"CONTRADICT","model_confidence":0.9901947379112244,"label_probabilities":{"CONTRADICT":0.9901947379112244,"NOINFO":0.0026921427343040705,"SUPPORT":0.007113173604011536},"accepted_for_verdict":true,"rejection_reasons":[],"required_label_confidence":0.0,"citations":[{"doc_id":45638119,"title":"ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.","sentence_index":4,"sentence_text":"In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.","sentence_sha256":"dadb76b5a6380749869898c8e6164f6977e845bc7df78d1c9892d2e197400ab6","rationale_probability":0.9997133612632751,"corpus_sentence_verified":true,"pmid":null,"doi":null,"source_url":null,"external_metadata_verified":false}],"ce_logit":15.65414810180664,"ce_rank":1,"rrf_score":0.03278688524590164,"normalized_relevance":1.0,"authority_ranking_score":0.85,"authority_score":0.5,"temporal_score":0.5,"study_design":"unknown","publication_year":null,"pmid":null,"doi":null,"source_url":null,"external_metadata_verified":false,"retraction_metadata_flag":false,"metadata_available":true,"metadata_source":"original_observed","lexical_coverage":0.5323962559424826,"shared_claim_terms":["aldh1","breast","expression"],"missing_marker_tokens":[]},{"doc_id":43385013,"rank":2,"title":"Epithelial and mesenchymal subpopulations within normal basal breast cell lines exhibit distinct stem cell/progenitor properties.","label":"NOINFO","model_confidence":null,"label_probabilities":null,"accepted_for_verdict":false,"rejection_reasons":["NO_SELECTED_RATIONALE","MODEL_NOINFO","LOW_LABEL_CONFIDENCE"],"required_label_confidence":null,"citations":[],"ce_logit":-7.41607666015625,"ce_rank":2,"rrf_score":0.016129032258064516,"normalized_relevance":0.2698315880863326,"authority_ranking_score":0.3388821116604328,"authority_score":0.5,"temporal_score":0.5,"study_design":"unknown","publication_year":null,"pmid":null,"doi":null,"source_url":null,"external_metadata_verified":false,"retraction_metadata_flag":false,"metadata_available":true,"metadata_source":"original_observed","lexical_coverage":0.0,"shared_claim_terms":[],"missing_marker_tokens":["aldh1"]},{"doc_id":8963413,"rank":3,"title":"PD-L1 expression in human cancers and its association with clinical outcomes","label":"SUPPORT","model_confidence":0.9622232913970947,"label_probabilities":{"CONTRADICT":0.033580999821424484,"NOINFO":0.004195645917207003,"SUPPORT":0.9622232913970947},"accepted_for_verdict":false,"rejection_reasons":["LOW_LABEL_CONFIDENCE"],"required_label_confidence":0.99,"citations":[{"doc_id":8963413,"title":"PD-L1 expression in human cancers and its association with clinical outcomes","sentence_index":2,"sentence_text":"In contrast, PD-L1 expression correlates with better clinical outcomes in breast cancer and merkel cell carcinoma.","sentence_sha256":"a160ffe3c890f998711f251d579f7b266a869f5199e4e9a8b8830f079c920578","rationale_probability":0.9999998807907104,"corpus_sentence_verified":true,"pmid":null,"doi":null,"source_url":null,"external_metadata_verified":false}],"ce_logit":-10.361875534057617,"ce_rank":3,"rrf_score":0.02565284178187404,"normalized_relevance":0.17659759024856633,"authority_ranking_score":0.27361831317399643,"authority_score":0.5,"temporal_score":0.5,"study_design":"unknown","publication_year":null,"pmid":null,"doi":null,"source_url":null,"external_metadata_verified":false,"retraction_metadata_flag":false,"metadata_available":true,"metadata_source":"original_observed","lexical_coverage":0.6126861718475772,"shared_claim_terms":["better","breast","cancer","expression","outcomes"],"missing_marker_tokens":["aldh1"]}],"conflict_detected":false,"conflict_pairs":[],"supporting_document_ids":[],"contradicting_document_ids":[45638119],"latency_ms":{"bm25":14.515115999984118,"dense":81.88364399984494,"fusion_cross_encoder":13091.888943999948,"authority_and_verification":10174.027990000013,"policy_conflict":0.3573549997781811,"end_to_end":23362.69199399976},"api_elapsed_ms":23362.762574000044,"retrieval":{"bm25_ids":[45638119,8963413,24341590,23830488,21439640,2140497,13906581,13069283,27240667,7821634,9394119,3285322,25973484,20886584,313403,16734530,12438901,4429932,13831558,37480103,4886637,25832301,15721252,8512633,16701509,52188256,38551172,7583725,36432234,13007205,27123743,16691520,24249915,22509015,15335331,16322674,1171121,17648235,8671456,13765757,29366489,20280410,2931832,22007333,2328272,32534305,5864770,15113221,18340282,4462079],"dense_ids":[45638119,43385013,3222187,2130391,24341590,22509015,24249915,29495185,31311495,21181273,24349992,19673227,25523969,18953920,21033230,17021845,15113221,2727303,24205118,13007205,21439640,20333864,5649538,7228140,11615422,4999633,31591262,1171121,22401720,18340282,13244602,31439189,313403,16734530,15721252,32423829,1866911,15832146,20280410,9486930,17648235,12762485,9558539,7821634,8963413,25973484,3858268,4418878,6517763,8891333],"rrf_ids":[45638119,24341590,21439640,22509015,24249915,8963413,313403,7821634,16734530,13007205,25973484,15721252,15113221,1171121,18340282,17648235,20280410,43385013,3222187,2130391,23830488,2140497,13906581,13069283,29495185,27240667,31311495,21181273,9394119,24349992,3285322,19673227,25523969,18953920,20886584,21033230,17021845,12438901,2727303,4429932,13831558,24205118,37480103,4886637,20333864,25832301,5649538,7228140,8512633,11615422],"cross_encoder":[{"doc_id":45638119,"ce_logit":15.65414810180664,"ce_rank":1,"rrf_score":0.03278688524590164},{"doc_id":43385013,"ce_logit":-7.41607666015625,"ce_rank":2,"rrf_score":0.016129032258064516},{"doc_id":8963413,"ce_logit":-10.361875534057617,"ce_rank":3,"rrf_score":0.02565284178187404},{"doc_id":7821634,"ce_logit":-13.042612075805664,"ce_rank":4,"rrf_score":0.0239010989010989},{"doc_id":15113221,"ce_logit":-14.350913047790527,"ce_rank":5,"rrf_score":0.022246272246272247},{"doc_id":313403,"ce_logit":-14.549271583557129,"ce_rank":6,"rrf_score":0.024086021505376344},{"doc_id":24341590,"ce_logit":-15.111237525939941,"ce_rank":7,"rrf_score":0.03125763125763126},{"doc_id":15721252,"ce_logit":-15.298660278320312,"ce_rank":8,"rrf_score":0.022574508560558024},{"doc_id":2130391,"ce_logit":-15.540489196777344,"ce_rank":9,"rrf_score":0.015625},{"doc_id":17648235,"ce_logit":-15.569770812988281,"ce_rank":10,"rrf_score":0.02010507173166296},{"doc_id":13007205,"ce_logit":-15.658561706542969,"ce_rank":11,"rrf_score":0.02361111111111111},{"doc_id":3222187,"ce_logit":-15.673340797424316,"ce_rank":12,"rrf_score":0.015873015873015872},{"doc_id":22509015,"ce_logit":-15.725162506103516,"ce_rank":13,"rrf_score":0.02578981302385558},{"doc_id":25973484,"ce_logit":-15.742067337036133,"ce_rank":14,"rrf_score":0.023132592401137242},{"doc_id":21439640,"ce_logit":-15.803070068359375,"ce_rank":15,"rrf_score":0.027730294396961064},{"doc_id":24249915,"ce_logit":-15.830765724182129,"ce_rank":16,"rrf_score":0.025678061306371368},{"doc_id":1171121,"ce_logit":-15.867934226989746,"ce_rank":17,"rrf_score":0.02167291471415183},{"doc_id":18340282,"ce_logit":-15.89876651763916,"ce_rank":18,"rrf_score":0.02028542303771662},{"doc_id":16734530,"ce_logit":-15.911959648132324,"ce_rank":19,"rrf_score":0.02379619260918253},{"doc_id":20280410,"ce_logit":-15.941610336303711,"ce_rank":20,"rrf_score":0.019904931669637554}],"latency_ms":{"bm25":14.515115999984118,"dense":81.88364399984494,"fusion_cross_encoder":13091.888943999948}},"limitations":["Corpus-only verification; NOINFO does not mean false.","Potential conflicts require human review of study comparability.","Authority scores are study-design/temporal heuristics, not clinical certainty."]}
+{
+  "request_id": "50a1f104-c239-42d3-8dd8-4e5676da0987",
+  "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+  "method": "bioevidence",
+  "metadata_mode": "original_observed",
+  "verdict": "CONTRADICT",
+  "decision_status": "CONTRADICTING_EVIDENCE_FOUND",
+  "documents": [
+    {
+      "doc_id": 45638119,
+      "rank": 1,
+      "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+      "label": "CONTRADICT",
+      "model_confidence": 0.9901947379112244,
+      "label_probabilities": {
+        "CONTRADICT": 0.9901947379112244,
+        "NOINFO": 0.0026921427343040705,
+        "SUPPORT": 0.007113173604011536
+      },
+      "accepted_for_verdict": true,
+      "rejection_reasons": [],
+      "required_label_confidence": 0.0,
+      "citations": [
+        {
+          "doc_id": 45638119,
+          "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+          "sentence_index": 4,
+          "sentence_text": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+          "sentence_sha256": "dadb76b5a6380749869898c8e6164f6977e845bc7df78d1c9892d2e197400ab6",
+          "rationale_probability": 0.9997133612632751,
+          "corpus_sentence_verified": true,
+          "pmid": null,
+          "doi": null,
+          "source_url": null,
+          "external_metadata_verified": false
+        }
+      ],
+      "ce_logit": 15.65414810180664,
+      "ce_rank": 1,
+      "rrf_score": 0.03278688524590164,
+      "normalized_relevance": 1.0,
+      "authority_ranking_score": 0.85,
+      "authority_score": 0.5,
+      "temporal_score": 0.5,
+      "study_design": "unknown",
+      "publication_year": null,
+      "pmid": null,
+      "doi": null,
+      "source_url": null,
+      "external_metadata_verified": false,
+      "retraction_metadata_flag": false,
+      "metadata_available": true,
+      "metadata_source": "original_observed",
+      "lexical_coverage": 0.5323962559424826,
+      "shared_claim_terms": [
+        "aldh1",
+        "breast",
+        "expression"
+      ],
+      "missing_marker_tokens": []
+    },
+    {
+      "doc_id": 43385013,
+      "rank": 2,
+      "title": "Epithelial and mesenchymal subpopulations within normal basal breast cell lines exhibit distinct stem cell/progenitor properties.",
+      "label": "NOINFO",
+      "model_confidence": null,
+      "label_probabilities": null,
+      "accepted_for_verdict": false,
+      "rejection_reasons": [
+        "NO_SELECTED_RATIONALE",
+        "MODEL_NOINFO",
+        "LOW_LABEL_CONFIDENCE"
+      ],
+      "required_label_confidence": null,
+      "citations": [],
+      "ce_logit": -7.41607666015625,
+      "ce_rank": 2,
+      "rrf_score": 0.016129032258064516,
+      "normalized_relevance": 0.2698315880863326,
+      "authority_ranking_score": 0.3388821116604328,
+      "authority_score": 0.5,
+      "temporal_score": 0.5,
+      "study_design": "unknown",
+      "publication_year": null,
+      "pmid": null,
+      "doi": null,
+      "source_url": null,
+      "external_metadata_verified": false,
+      "retraction_metadata_flag": false,
+      "metadata_available": true,
+      "metadata_source": "original_observed",
+      "lexical_coverage": 0.0,
+      "shared_claim_terms": [],
+      "missing_marker_tokens": [
+        "aldh1"
+      ]
+    },
+    {
+      "doc_id": 8963413,
+      "rank": 3,
+      "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+      "label": "SUPPORT",
+      "model_confidence": 0.9622232913970947,
+      "label_probabilities": {
+        "CONTRADICT": 0.033580999821424484,
+        "NOINFO": 0.004195645917207003,
+        "SUPPORT": 0.9622232913970947
+      },
+      "accepted_for_verdict": false,
+      "rejection_reasons": [
+        "LOW_LABEL_CONFIDENCE"
+      ],
+      "required_label_confidence": 0.99,
+      "citations": [
+        {
+          "doc_id": 8963413,
+          "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+          "sentence_index": 2,
+          "sentence_text": "In contrast, PD-L1 expression correlates with better clinical outcomes in breast cancer and merkel cell carcinoma.",
+          "sentence_sha256": "a160ffe3c890f998711f251d579f7b266a869f5199e4e9a8b8830f079c920578",
+          "rationale_probability": 0.9999998807907104,
+          "corpus_sentence_verified": true,
+          "pmid": null,
+          "doi": null,
+          "source_url": null,
+          "external_metadata_verified": false
+        }
+      ],
+      "ce_logit": -10.361875534057617,
+      "ce_rank": 3,
+      "rrf_score": 0.02565284178187404,
+      "normalized_relevance": 0.17659759024856633,
+      "authority_ranking_score": 0.27361831317399643,
+      "authority_score": 0.5,
+      "temporal_score": 0.5,
+      "study_design": "unknown",
+      "publication_year": null,
+      "pmid": null,
+      "doi": null,
+      "source_url": null,
+      "external_metadata_verified": false,
+      "retraction_metadata_flag": false,
+      "metadata_available": true,
+      "metadata_source": "original_observed",
+      "lexical_coverage": 0.6126861718475772,
+      "shared_claim_terms": [
+        "better",
+        "breast",
+        "cancer",
+        "expression",
+        "outcomes"
+      ],
+      "missing_marker_tokens": [
+        "aldh1"
+      ]
+    }
+  ],
+  "conflict_detected": false,
+  "conflict_pairs": [],
+  "supporting_document_ids": [],
+  "contradicting_document_ids": [
+    45638119
+  ],
+  "latency_ms": {
+    "bm25": 14.515115999984118,
+    "dense": 81.88364399984494,
+    "fusion_cross_encoder": 13091.888943999948,
+    "authority_and_verification": 10174.027990000013,
+    "policy_conflict": 0.3573549997781811,
+    "end_to_end": 23362.69199399976
+  },
+  "api_elapsed_ms": 23362.762574000044,
+  "retrieval": {
+    "bm25_ids": [
+      45638119,
+      8963413,
+      24341590,
+      23830488,
+      21439640,
+      2140497,
+      13906581,
+      13069283,
+      27240667,
+      7821634,
+      9394119,
+      3285322,
+      25973484,
+      20886584,
+      313403,
+      16734530,
+      12438901,
+      4429932,
+      13831558,
+      37480103,
+      4886637,
+      25832301,
+      15721252,
+      8512633,
+      16701509,
+      52188256,
+      38551172,
+      7583725,
+      36432234,
+      13007205,
+      27123743,
+      16691520,
+      24249915,
+      22509015,
+      15335331,
+      16322674,
+      1171121,
+      17648235,
+      8671456,
+      13765757,
+      29366489,
+      20280410,
+      2931832,
+      22007333,
+      2328272,
+      32534305,
+      5864770,
+      15113221,
+      18340282,
+      4462079
+    ],
+    "dense_ids": [
+      45638119,
+      43385013,
+      3222187,
+      2130391,
+      24341590,
+      22509015,
+      24249915,
+      29495185,
+      31311495,
+      21181273,
+      24349992,
+      19673227,
+      25523969,
+      18953920,
+      21033230,
+      17021845,
+      15113221,
+      2727303,
+      24205118,
+      13007205,
+      21439640,
+      20333864,
+      5649538,
+      7228140,
+      11615422,
+      4999633,
+      31591262,
+      1171121,
+      22401720,
+      18340282,
+      13244602,
+      31439189,
+      313403,
+      16734530,
+      15721252,
+      32423829,
+      1866911,
+      15832146,
+      20280410,
+      9486930,
+      17648235,
+      12762485,
+      9558539,
+      7821634,
+      8963413,
+      25973484,
+      3858268,
+      4418878,
+      6517763,
+      8891333
+    ],
+    "rrf_ids": [
+      45638119,
+      24341590,
+      21439640,
+      22509015,
+      24249915,
+      8963413,
+      313403,
+      7821634,
+      16734530,
+      13007205,
+      25973484,
+      15721252,
+      15113221,
+      1171121,
+      18340282,
+      17648235,
+      20280410,
+      43385013,
+      3222187,
+      2130391,
+      23830488,
+      2140497,
+      13906581,
+      13069283,
+      29495185,
+      27240667,
+      31311495,
+      21181273,
+      9394119,
+      24349992,
+      3285322,
+      19673227,
+      25523969,
+      18953920,
+      20886584,
+      21033230,
+      17021845,
+      12438901,
+      2727303,
+      4429932,
+      13831558,
+      24205118,
+      37480103,
+      4886637,
+      20333864,
+      25832301,
+      5649538,
+      7228140,
+      8512633,
+      11615422
+    ],
+    "cross_encoder": [
+      {
+        "doc_id": 45638119,
+        "ce_logit": 15.65414810180664,
+        "ce_rank": 1,
+        "rrf_score": 0.03278688524590164
+      },
+      {
+        "doc_id": 43385013,
+        "ce_logit": -7.41607666015625,
+        "ce_rank": 2,
+        "rrf_score": 0.016129032258064516
+      },
+      {
+        "doc_id": 8963413,
+        "ce_logit": -10.361875534057617,
+        "ce_rank": 3,
+        "rrf_score": 0.02565284178187404
+      },
+      {
+        "doc_id": 7821634,
+        "ce_logit": -13.042612075805664,
+        "ce_rank": 4,
+        "rrf_score": 0.0239010989010989
+      },
+      {
+        "doc_id": 15113221,
+        "ce_logit": -14.350913047790527,
+        "ce_rank": 5,
+        "rrf_score": 0.022246272246272247
+      },
+      {
+        "doc_id": 313403,
+        "ce_logit": -14.549271583557129,
+        "ce_rank": 6,
+        "rrf_score": 0.024086021505376344
+      },
+      {
+        "doc_id": 24341590,
+        "ce_logit": -15.111237525939941,
+        "ce_rank": 7,
+        "rrf_score": 0.03125763125763126
+      },
+      {
+        "doc_id": 15721252,
+        "ce_logit": -15.298660278320312,
+        "ce_rank": 8,
+        "rrf_score": 0.022574508560558024
+      },
+      {
+        "doc_id": 2130391,
+        "ce_logit": -15.540489196777344,
+        "ce_rank": 9,
+        "rrf_score": 0.015625
+      },
+      {
+        "doc_id": 17648235,
+        "ce_logit": -15.569770812988281,
+        "ce_rank": 10,
+        "rrf_score": 0.02010507173166296
+      },
+      {
+        "doc_id": 13007205,
+        "ce_logit": -15.658561706542969,
+        "ce_rank": 11,
+        "rrf_score": 0.02361111111111111
+      },
+      {
+        "doc_id": 3222187,
+        "ce_logit": -15.673340797424316,
+        "ce_rank": 12,
+        "rrf_score": 0.015873015873015872
+      },
+      {
+        "doc_id": 22509015,
+        "ce_logit": -15.725162506103516,
+        "ce_rank": 13,
+        "rrf_score": 0.02578981302385558
+      },
+      {
+        "doc_id": 25973484,
+        "ce_logit": -15.742067337036133,
+        "ce_rank": 14,
+        "rrf_score": 0.023132592401137242
+      },
+      {
+        "doc_id": 21439640,
+        "ce_logit": -15.803070068359375,
+        "ce_rank": 15,
+        "rrf_score": 0.027730294396961064
+      },
+      {
+        "doc_id": 24249915,
+        "ce_logit": -15.830765724182129,
+        "ce_rank": 16,
+        "rrf_score": 0.025678061306371368
+      },
+      {
+        "doc_id": 1171121,
+        "ce_logit": -15.867934226989746,
+        "ce_rank": 17,
+        "rrf_score": 0.02167291471415183
+      },
+      {
+        "doc_id": 18340282,
+        "ce_logit": -15.89876651763916,
+        "ce_rank": 18,
+        "rrf_score": 0.02028542303771662
+      },
+      {
+        "doc_id": 16734530,
+        "ce_logit": -15.911959648132324,
+        "ce_rank": 19,
+        "rrf_score": 0.02379619260918253
+      },
+      {
+        "doc_id": 20280410,
+        "ce_logit": -15.941610336303711,
+        "ce_rank": 20,
+        "rrf_score": 0.019904931669637554
+      }
+    ],
+    "latency_ms": {
+      "bm25": 14.515115999984118,
+      "dense": 81.88364399984494,
+      "fusion_cross_encoder": 13091.888943999948
+    }
+  },
+  "limitations": [
+    "Corpus-only verification; NOINFO does not mean false.",
+    "Potential conflicts require human review of study comparability.",
+    "Authority scores are study-design/temporal heuristics, not clinical certainty."
+  ]
+}

@@ -1,0 +1,7 @@
+method,predictions,reports,unique_claims,invalid_sentence_indices,status
+tfidf,300,300,300,0,PASSED
+hybrid_rrf,300,300,300,0,PASSED
+cross_encoder,300,300,300,0,PASSED
+authority_only,300,300,300,0,PASSED
+temporal_only,300,300,300,0,PASSED
+bioevidence,300,300,300,0,PASSED

@@ -29,3 +29,29 @@ Full execution evidence:
 GitHub-hosted Actions runners were unavailable during
 the validation attempt. The same Docker packaging was
 therefore validated using Google Cloud Shell.
+
+## Phase 11J — Corrected CPU Docker Validation
+
+Validated on 1 January 2027 using Google Cloud Shell.
+
+| Validation | Result |
+|---|---:|
+| Docker image build | Passed |
+| Fast regression tests | 40/40 |
+| Live integration tests | 5/5 |
+| Total tests | 45/45 |
+| Runtime files verified | 36 |
+| Corpus documents | 5,183 |
+| Models loaded | 4 |
+| Exit code | 0 |
+
+The corrected inference engine uses evidence-first
+input formatting for both RoBERTa verification stages.
+
+### Validation artifacts
+
+- [Docker validation log](validation/phase11j/docker-validation.txt)
+- [API response](validation/phase11j/api-response.json)
+- [Validation status](validation/phase11j/validation_status.json)
+- [Technical report](docs/BioEvidence_Technical_Report.pdf)
+
