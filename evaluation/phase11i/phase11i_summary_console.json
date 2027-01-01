@@ -1,0 +1,21 @@
+{
+  "phase": "11I",
+  "claims": 300,
+  "requests": 900,
+  "stage_gate": true,
+  "raw_replication_gate": true,
+  "exact_raw_evidence_parity_all_methods": false,
+  "candidate_patch_written": true,
+  "patch_error": null,
+  "evaluator_failures": [],
+  "candidate_modes": {
+    "rationale": "evidence_first",
+    "label": "evidence_first",
+    "join": "space"
+  },
+  "status": "REVIEW_CANDIDATE",
+  "locked_policy_unchanged": true,
+  "deployment_validation": "NOT RUN; CPU/API/Docker tests and source review required even if gate passed",
+  "fingerprint": "47998903d4e081fd89600e12b15f45beb7efd1716f6e87350a2fc447b259e197",
+  "fast_pytest_exit_code": 0
+}

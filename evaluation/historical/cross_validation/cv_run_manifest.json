@@ -1,0 +1,39 @@
+{
+  "signature": "d497f0e3a02c36c5be44cbb7a79ac45c0c62bda952d2fc4085642825bc12f029",
+  "protocol": {
+    "experiment": "Budget-conscious VeriSci CV",
+    "folds": 5,
+    "epochs": 2,
+    "seed": 42,
+    "gpu_batch_size": 4,
+    "gradient_accumulation": 8,
+    "effective_batch_size": 32,
+    "max_length": 512,
+    "rationale_threshold": 0.5,
+    "max_negatives_per_document": 6,
+    "mixed_precision": "FP16",
+    "gradient_checkpointing": true,
+    "encoder_lr": 1e-05,
+    "rationale_head_lr": 0.001,
+    "label_head_lr": 1e-05,
+    "rationale_initialization": "roberta_large_base",
+    "label_initialization": "label_roberta_large_fever",
+    "label_order": [
+      "CONTRADICT",
+      "NOT_ENOUGH_INFO",
+      "SUPPORT"
+    ],
+    "checkpoint_selection": "Fixed final epoch",
+    "outer_fold_used_for_training": false,
+    "implementation": "Modern reduced-budget training loop"
+  },
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "status": "COMPLETED",
+  "completed_at": "2026-12-27T16:36:17.566127+00:00"
+}

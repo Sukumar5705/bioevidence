@@ -1,0 +1,3 @@
+method,metric,difference_pp,ci95_lower_pp,ci95_upper_pp,corrected_claims,regressed_claims,mcnemar_exact_p,bootstrap_repetitions,seed
+cross_encoder,claim_macro_f1,-1.2125170847096745,-5.41739174110258,2.8829661682172167,18,23,0.5327092552361137,5000,42
+bioevidence,claim_macro_f1,-1.3036177592624543,-5.570574120817961,2.7472196818555354,18,23,0.5327092552361137,5000,42

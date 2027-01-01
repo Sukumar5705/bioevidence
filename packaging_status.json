@@ -1,40 +1,60 @@
 {
   "docker_validation": {
+    "phase": "11J",
+    "date": "2027-01-01",
     "status": "PASSED",
-    "validation_environment": "Google Cloud Shell",
-    "device": "CPU",
-    "cpu_cores": 4,
-    "ram_gib_approx": 15,
-    "docker_version": "29.10.2",
-    "docker_compose_version": "5.8.1",
-    "docker_image_build": "PASSED",
-    "compose_validation": "PASSED",
-    "runtime_integrity": "PASSED",
-    "fastapi_smoke_test": "PASSED",
-    "core_api_regression_tests": {
-      "passed": 39,
+    "source": "User-supplied Cloud Shell console transcript; not independently rerun here",
+    "cpu_image_build": "PASSED",
+    "fast_pytest": {
+      "passed": 40,
       "failed": 0,
-      "duration_seconds": 1.59
+      "warnings": 1,
+      "seconds": 1.79
     },
-    "live_integration_tests": {
+    "live_pytest": {
       "passed": 5,
       "failed": 0,
-      "duration_seconds": 133.05
+      "warnings": 5,
+      "seconds": 120.02
     },
-    "total_tests": 44,
-    "total_passed": 44,
-    "total_failed": 0,
-    "test_success_rate": 1.0,
-    "smoke_test_latency_ms": {
-      "bm25": 14.8005,
-      "dense": 70.7070,
-      "fusion_cross_encoder": 16293.4491,
-      "authority_and_verification": 15350.6302,
-      "policy_conflict": 0.2207,
-      "end_to_end": 31729.8331
+    "total_passed": 45,
+    "validation_exit_code": 0,
+    "runtime_files_verified": 36,
+    "corpus_documents": 5183,
+    "model_count": 4,
+    "docker_smoke": {
+      "verdict": "SUPPORT",
+      "seconds": 38.680536386
     },
-    "validation_log": "evaluation/docker/docker-validation.log",
-    "latency_scope": "Single CPU smoke-test observation",
-    "github_actions_status": "Runner allocation unavailable during validation"
-  }
+    "manual_api": {
+      "claim_id": 51,
+      "verdict": "CONTRADICT",
+      "end_to_end_seconds": 23.362691994
+    },
+    "exact_historical_parity": false,
+    "reviewer_runtime_access_verified": false
+  },
+  "status": "PASSED",
+  "final_evaluation": {
+    "development_claims": 300,
+    "inference_requests": 900,
+    "prediction_files": 6,
+    "retrieval_micro_f1": 0.32642,
+    "sentence_selection_f1": 0.536585,
+    "sentence_label_f1": 0.47561,
+    "abstract_label_only_f1": 0.592593,
+    "abstract_rationalized_f1": 0.571429,
+    "claim_macro_f1": 0.671785,
+    "mean_gpu_latency_seconds": 1.300606,
+    "potential_conflicts": 5,
+    "evaluation_policy": "locked",
+    "evaluation_scope": "SciFact development"
+  },
+  "runtime_correction": {
+    "input_order": "evidence_first",
+    "rationale_agreement": 0.999215,
+    "label_agreement": 1.0,
+    "exact_historical_parity": false
+  },
+  "technical_report": "docs/BioEvidence_Technical_Report.pdf"
 }

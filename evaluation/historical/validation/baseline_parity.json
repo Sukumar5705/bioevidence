@@ -1,0 +1,6 @@
+{
+  "prediction_parity": true,
+  "metric_parity": true,
+  "claims": 300,
+  "status": "PASSED"
+}

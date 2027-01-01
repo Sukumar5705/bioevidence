@@ -1,0 +1,12 @@
+{
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "faiss": "1.16.1",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "batch_size": 16,
+  "precision": "FP32",
+  "engine_sha256": "88cef1929074e83b32c22c264ece7f4ad90bd000cc1fbaa26e89fa63159df30c",
+  "evaluator_sha256": "6003cf8b258abaaad4934996d9ac5c4ebd4e15f1cf2ea6b133053bf7f9be1b1d",
+  "runtime_manifest_sha256": "2af28a1acffd29d37d79586c4cdf2806c893c8e1c7d5ecf7722401726af50de7"
+}

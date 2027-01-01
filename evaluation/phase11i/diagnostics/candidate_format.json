@@ -1,0 +1,7 @@
+{
+  "rationale": "evidence_first",
+  "label": "evidence_first",
+  "join": "space",
+  "rationale_threshold": 0.5,
+  "selection": "historical model output agreement only"
+}

@@ -1,0 +1,301 @@
+claim_id,claim,gold_label,baseline_verdict,hybrid_verdict,original_bioevidence_verdict,combined_verdict,correct_baseline_documents,correct_combined_documents,category
+1,0-dimensional biomaterials show inductive properties.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+3,"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+5,1/2000 in UK have abnormal PrP positivity.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+13,5% of perinatal mortality is due to low birth weight.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+36,A deficiency of vitamin B12 increases blood levels of homocysteine.,NOINFO,CONTRADICT,NOINFO,NOINFO,NOINFO,0,0,CORRECTED_NOINFO
+42,A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+48,"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+49,ADAR1 binds to Dicer to cleave pre-miRNA.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+50,AIRE is expressed in some skin tumors.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+51,ALDH1 expression is associated with better breast cancer outcomes.,CONTRADICT,CONTRADICT,NOINFO,NOINFO,CONTRADICT,0,1,EVIDENCE_IMPROVEMENT
+53,ALDH1 expression is associated with poorer prognosis in breast cancer.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,CONTRADICT,NOINFO,NOINFO,NOINFO,CONTRADICT,0,1,CORRECTED_CONTRADICT
+56,APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+57,"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+70,Activation of PPM1D suppresses p53 function.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,2,1,UNCHANGED
+72,Activator-inhibitor pairs are provided dorsally by Admpchordin.,NOINFO,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,0,REGRESSION
+75,"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+94,Albendazole is used to treat lymphatic filariasis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+99,Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+100,All hematopoietic stem cells segregate their chromosomes randomly.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+115,Anthrax spores can be disposed of easily after they are dispersed.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+118,Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+124,Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+127,Arginine 90 in p150n is important for interaction with EB1.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+128,Arterioles have a larger lumen diameter than venules.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+129,Articles published in open access format are less likely to be cited than traditional journals.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+130,Articles published in open access format are more likely to be cited than traditional journals.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+132,Aspirin inhibits the production of PGE2.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+133,"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+137,Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+141,Auditory entrainment is strengthened when people see congruent visual and auditory information.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+142,Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+143,Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+146,Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.,SUPPORT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+148,Autophagy declines in aged organisms.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+163,Bariatric surgery has a positive impact on mental health.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+171,Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,MISSED_CONTRADICT
+179,Birth-weight is positively associated with breast cancer.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,2,1,UNCHANGED
+180,Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+183,Bone marrow cells contribute to adult macrophage compartments.,CONTRADICT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,MISSED_CONTRADICT
+185,Breast cancer development is determined exclusively by genetic factors.,CONTRADICT,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,0,CORRECTED_CONTRADICT
+198,CCL19 is absent within dLNs.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+208,CHEK2 is not associated with breast cancer.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,1,1,CORRECTED_SUPPORT
+212,CR is associated with higher methylation age.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+213,CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+216,CX3CR1 on the Th2 cells impairs T cell survival,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+217,CX3CR1 on the Th2 cells promotes T cell survival,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,SUPPORT,CONTRADICT,NOINFO,NOINFO,CONTRADICT,0,0,UNCHANGED
+219,CX3CR1 on the Th2 cells suppresses airway inflammation.,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+230,Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+232,Cataract and trachoma are the primary cause of blindness in Southern Sudan.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+233,Cell autonomous sex determination in somatic cells does not occur in Galliformes.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+236,Cell autonomous sex determination in somatic cells occurs in Passeriformes.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+237,Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+238,Cells undergoing methionine restriction may activate miRNAs.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+239,Cellular aging closely links to an older appearance.,SUPPORT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+248,Chenodeosycholic acid treatment increases whole-body energy expenditure.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+249,Chenodeosycholic acid treatment reduces whole-body energy expenditure.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+261,"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,1,EVIDENCE_IMPROVEMENT
+268,Cold exposure increases BAT recruitment.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+269,Cold exposure reduces BAT recruitment.,NOINFO,NOINFO,CONTRADICT,CONTRADICT,NOINFO,0,0,UNCHANGED
+274,Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,MISSED_CONTRADICT
+275,Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+279,Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+295,Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+298,Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+300,Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+303,DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+312,De novo assembly of sequence data has more specific contigs than unassembled sequence data.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+314,Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,REGRESSION
+324,Deleting Raptor reduces G-CSF levels.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+327,Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+338,Dexamethasone decreases risk of postoperative bleeding.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+343,Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.,SUPPORT,SUPPORT,NOINFO,NOINFO,NOINFO,0,0,REGRESSION
+350,Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+354,Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+362,During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+380,Enhanced early production of inflammatory chemokines improves viral control in the lung.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+384,Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+385,Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.,SUPPORT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+386,Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+388,Ethanol stress decreases the expression of IBP in bacteria.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+399,Exposure to fine particulate air pollution is relate to anxiety prevalence.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+410,Febrile seizures increase the threshold for development of epilepsy.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+411,Febrile seizures reduce the threshold for development of epilepsy.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+415,Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,NOINFO,1,0,REGRESSION
+421,Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+431,FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).,SUPPORT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+436,Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+437,Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+439,Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+440,Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+443,GATA-3 is important for hematopoietic stem cell (HSC) function.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+452,Gene expression does not vary appreciably across genetically identical cells.,CONTRADICT,NOINFO,NOINFO,NOINFO,CONTRADICT,0,0,CORRECTED_CONTRADICT
+475,Glycolysis is one of the primary glycometabolic pathways in cells.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+478,Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+491,HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+501,Headaches are not correlated with cognitive impairment.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,1,EVIDENCE_IMPROVEMENT
+502,"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+507,Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.,NOINFO,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,CORRECTED_NOINFO
+508,Hematopoietic Stem Cell purification reaches purity rate of up to 50%.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+513,High cardiopulmonary fitness causes increased mortality rate.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.,NOINFO,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,0,REGRESSION
+516,High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+517,High levels of copeptin decrease risk of diabetes.,NOINFO,CONTRADICT,SUPPORT,SUPPORT,NOINFO,0,0,CORRECTED_NOINFO
+521,High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+525,Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.,SUPPORT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+527,Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+528,Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+532,Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+533,Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+535,Hypertension is frequently observed in type 1 diabetes patients.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+536,Hypocretin neurones induce panicprone state in rats.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+539,Hypoglycemia increases the risk of dementia.,SUPPORT,CONTRADICT,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+540,Hypothalamic glutamate neurotransmission is crucial to energy balance.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,UNCHANGED
+544,IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.,NOINFO,SUPPORT,NOINFO,NOINFO,NOINFO,0,0,CORRECTED_NOINFO
+549,IRG1 has antiviral effects against neurotropic viruses.,SUPPORT,SUPPORT,NOINFO,NOINFO,NOINFO,1,1,REGRESSION
+551,ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+552,IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+554,Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+560,Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.,NOINFO,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,CORRECTED_NOINFO
+569,"In adult tissue, most T cells are memory T cells.",SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+575,"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+577,"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+578,"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",CONTRADICT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+587,"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+589,"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+593,Incidence of heart failure decreased by 10% in women since 1979.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+597,Incidence rates of cervical cancer have decreased.,SUPPORT,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,REGRESSION
+598,Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+613,Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+619,Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+623,Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.,NOINFO,CONTRADICT,NOINFO,NOINFO,NOINFO,0,0,CORRECTED_NOINFO
+628,Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+636,"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+637,Input from  mental and physical health care professionals is effective at decreasing homelessness.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+641,Insomnia can be effectively treated with cognitive behavioral therapy.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+644,Insulin increases risk of severe kidney failure.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+649,Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+659,Ivermectin is used to treat lymphatic filariasis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+660,Ivermectin is used to treat onchocerciasis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+674,LDL cholesterol has no involvement in the development of cardiovascular disease.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+684,Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+690,Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+691,Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+692,Leuko-increased blood increases infectious complications in red blood cell transfusion.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+693,Leuko-reduced blood reduces infectious complications in red blood cell transfusion.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+700,Localization of PIN1 in the Arabidopsis embryo does not require VPS9a,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+702,Localization of PIN1 in the roots of Arabidopsis does not require VPS9a,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+715,Low expression of miR7a does represses target genes and exerts a biological function in ovaries.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+716,Low expression of miR7a exerts a biological function in testis.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+718,Low nucleosome occupancy correlates with low methylation levels across species.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+721,Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+723,Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+727,Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+728,Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.,CONTRADICT,CONTRADICT,NOINFO,NOINFO,NOINFO,1,0,REGRESSION
+729,Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+742,Macrolides have no protective effect against myocardial infarction.,SUPPORT,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,REGRESSION
+743,Macrolides protect against myocardial infarction.,CONTRADICT,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,MISSED_CONTRADICT
+744,Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,UNCHANGED
+756,Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,0,UNCHANGED
+759,Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+768,Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+770,Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+775,Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,1,0,MISSED_CONTRADICT
+783,Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+784,MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+785,Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+793,Mitochondria are uninvolved in apoptosis.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,1,EVIDENCE_IMPROVEMENT
+800,Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.,NOINFO,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,REGRESSION
+805,Monoclonal antibody targeting of N-cadherin inhibits metastasis.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+808,Most termination events in Okazaki fragments are sequence specific.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+811,Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+814,"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+820,N-terminal cleavage increases success identifying transcription start sites.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+821,N-terminal cleavage reduces success identifying transcription start sites.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+823,N348I mutations cause resistance to zidovudine (AZT).,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+830,NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+831,NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.,NOINFO,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,REGRESSION
+832,NFAT4 activation requires IP3R-mediated Ca2+ mobilization.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+834,NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.,NOINFO,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,REGRESSION
+837,NR5A2 is important in development of endometrial tissues.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,1,EVIDENCE_IMPROVEMENT
+839,Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+845,Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+847,New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.,CONTRADICT,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,1,CORRECTED_CONTRADICT
+852,Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+859,Normal expression of RUNX1 has tumor-promoting effects.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+870,Obesity decreases life quality.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+873,Obesity is determined solely by environmental factors.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+879,Occupancy of ribosomes by IncRNAs do not make functional peptides.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+880,Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+882,Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+887,Only a minority of cells survive development after differentiation into stress-resistant spores.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+903,PD-1 triggering on monocytes reduces IL-10 production by monocytes.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+904,PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+907,PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+911,PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+913,PPAR-RXRs are inhibited by PPAR ligands.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+914,PPAR-RXRs can be activated by PPAR ligands.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+921,Participating in six months of physical activity improves cognitive functioning.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,1,EVIDENCE_IMPROVEMENT
+922,Patients in stable partnerships have a faster progression from HIV to AIDS.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+936,Peroxynitrite is required for nitration of TCR/CD8.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+956,Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+957,Podocytes are motile and migrate in the presence of injury.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+960,Polymeal nutrition reduces cardiovascular mortality.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+967,Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+971,Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,1,EVIDENCE_IMPROVEMENT
+975,Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.,NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+982,Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+985,Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+993,Pyridostatin destabilizes the G - quadruplex in the telomeric region.,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,UNCHANGED
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,2,EVIDENCE_IMPROVEMENT
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,CONTRADICT,NOINFO,NOINFO,NOINFO,SUPPORT,0,0,MISSED_CONTRADICT
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1099,Statins decrease blood cholesterol.,NOINFO,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,CORRECTED_NOINFO
+1100,Statins increase blood cholesterol.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1110,Suboptimal nutrition is not predictive of chronic disease,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,1,EVIDENCE_IMPROVEMENT
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,NOINFO,1,0,REGRESSION
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,CONTRADICT,NOINFO,NOINFO,NOINFO,CONTRADICT,0,1,CORRECTED_CONTRADICT
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,SUPPORT,SUPPORT,NOINFO,NOINFO,NOINFO,1,1,REGRESSION
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1163,The DdrB protein from Deinococcus radiodurans is an alternative SSB.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1175,The PPR MDA5 has two N-terminal CARD domains.,NOINFO,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,REGRESSION
+1179,The PRR MDA5 has a central DExD/H RNA helices domain.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1180,The PRR MDA5 is a sensor of RNA virus infection.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+1185,The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1187,The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1191,The amount of publicly available DNA data doubles every 10 years.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1194,The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1196,The availability of safe places to study is effective at decreasing homelessness.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1197,The availability of safe places to study is not effective at decreasing homelessness.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1199,The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.,NOINFO,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,CORRECTED_NOINFO
+1200,The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1202,The center of the granuloma in an immune cell induces a pro-inflammatory immune response.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1204,The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+1207,The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1213,The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.,NOINFO,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,REGRESSION
+1216,The extracellular domain of TMEM27 is cleaved in human beta cells.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1221,The genomic aberrations found in matasteses are very similar to those found in the primary tumor.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1225,The locus rs647161 is associated with colorectal carcinoma.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1226,"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",NOINFO,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,FALSE_SUPPORT
+1232,The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1241,The myocardial lineage develops from cardiac progenitors of mesodermal origin.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1245,The one-child policy has been successful in lowering population growth.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1259,The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,NOINFO,0,0,REGRESSION
+1262,The repair of Cas9-induced double strand breaks in human DNA is error-prone.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1266,"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",SUPPORT,SUPPORT,NOINFO,SUPPORT,SUPPORT,1,1,UNCHANGED
+1270,The risk of male prisoners harming themselves is ten times that of female prisoners.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1271,The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1272,The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1273,The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1274,The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1280,"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1281,The ureABIEFGH gene cluster is induced by nickel (II) ion.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1282,Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1290,There is an inverse relationship between hip fractures and statin use.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+1292,There is no association between HNF4A mutations and diabetes risks.,NOINFO,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,0,REGRESSION
+1298,Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1303,Tirasemtiv has no effect on fast-twitch muscle.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1316,Transferred UCB T cells acquire a memory-like phenotype in recipients.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1319,Transplanted human glial cells can differentiate within the host animal.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1320,Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.,CONTRADICT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,MISSED_CONTRADICT
+1332,Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.,NOINFO,NOINFO,NOINFO,CONTRADICT,NOINFO,0,0,UNCHANGED
+1335,UCB T cells maintain high TCR diversity after transplantation.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1336,UCB T cells reduce TCR diversity after transplantation.,CONTRADICT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+1337,Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1339,Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1344,Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.,NOINFO,NOINFO,SUPPORT,SUPPORT,NOINFO,0,0,UNCHANGED
+1352,Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,1,1,UNCHANGED
+1359,Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,1,1,UNCHANGED
+1362,Venules have a larger lumen diameter than arterioles.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1363,Venules have a thinner or absent smooth layer compared to arterioles.,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1368,Vitamin D deficiency effects the term of delivery.,SUPPORT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,1,CORRECTED_SUPPORT
+1370,Vitamin D deficiency is unrelated to birth weight.,CONTRADICT,NOINFO,CONTRADICT,CONTRADICT,CONTRADICT,0,1,CORRECTED_CONTRADICT
+1379,Women with a higher birth weight are more likely to develop breast cancer later in life.,SUPPORT,SUPPORT,SUPPORT,SUPPORT,SUPPORT,2,1,UNCHANGED
+1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.,CONTRADICT,NOINFO,SUPPORT,SUPPORT,SUPPORT,0,0,MISSED_CONTRADICT
+1385,cSMAC formation enhances weak ligand signalling.,SUPPORT,CONTRADICT,CONTRADICT,CONTRADICT,CONTRADICT,0,0,UNCHANGED
+1389,mTORC2 regulates intracellular cysteine levels through xCT inhibition.,SUPPORT,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED
+1395,p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).,NOINFO,NOINFO,NOINFO,NOINFO,NOINFO,0,0,UNCHANGED

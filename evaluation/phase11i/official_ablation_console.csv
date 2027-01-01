@@ -1,0 +1,7 @@
+method,policy,sentence_selection.f1,sentence_label.f1,abstract_label_only.f1,abstract_rationalized.f1
+tfidf,raw,0.482549,0.430956,0.520619,0.5
+tfidf,locked,0.475043,0.423408,0.520958,0.502994
+cross_encoder,raw,0.508701,0.452477,0.547085,0.520179
+cross_encoder,locked,0.529501,0.468986,0.585752,0.564644
+bioevidence,raw,0.512129,0.455526,0.54955,0.522523
+bioevidence,locked,0.536585,0.47561,0.592593,0.571429

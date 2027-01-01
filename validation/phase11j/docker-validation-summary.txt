@@ -1,0 +1,7 @@
+Selected verified lines from supplied Cloud Shell console transcript, 1 January 2027 (not the full original log).
+#13 7.676 40 passed, 1 warning in 1.79s
+Image build and fast tests passed
+5 passed, 5 warnings in 120.02s (0:02:00)
+Validation exit code: 0
+CPU Docker verification passed SUPPORT {'bm25': 15.015248000054271, 'dense': 82.21889500009638, 'fusion_cross_encoder': 16202.753931000188, 'authority_and_verification': 22379.693627999586, 'po
+Manual HTTP example: CONTRADICT, end_to_end 23362.69199399976 ms.
