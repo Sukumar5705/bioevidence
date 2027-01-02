@@ -2,7 +2,7 @@
 
 ## 1. Runtime
 
-Use the repository root. For the private Kaggle runtime, authenticate with an authorized account. In Cloud Shell use a temporary working directory with sufficient space for the approximately 3.6 GB runtime, its compressed archive and Docker layers. Keep credentials out of Git.
+From the repository root, download the runtime from the public Kaggle dataset (https://www.kaggle.com/datasets/galigopuram/bioevidence-phase10-runtime). Use your own Kaggle API credentials if required.
 
 ```bash
 python3 -m venv /tmp/bio-runtime-venv
