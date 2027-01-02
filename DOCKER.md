@@ -1,7 +1,6 @@
 ## Docker Validation Results
 
-BioEvidence was successfully built and tested in a CPU-only
-Google Cloud Shell environment.
+BioEvidence was successfully built and tested in a CPU-only.
 
 | Validation | Result |
 |---|---|
